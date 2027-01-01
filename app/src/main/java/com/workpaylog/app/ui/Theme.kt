@@ -26,6 +26,7 @@ private val Light = lightColorScheme(
     surfaceContainerHighest = Color(0xFFE0E4E0),
     outline = Color(0xFF707974), outlineVariant = Color(0xFFBFC9C3),
     surfaceTint = Color(0xFF1D5B4F),
+    inverseSurface = Color(0xFF2D322F), inverseOnSurface = Color(0xFFEEF2EE), inversePrimary = Color(0xFF9AD2C2),
 )
 private val Dark = darkColorScheme(
     primary = Color(0xFF9AD2C2), onPrimary = Color(0xFF00382E),
@@ -42,6 +43,7 @@ private val Dark = darkColorScheme(
     surfaceContainerHighest = Color(0xFF313633),
     outline = Color(0xFF89938E), outlineVariant = Color(0xFF404945),
     surfaceTint = Color(0xFF9AD2C2),
+    inverseSurface = Color(0xFFE0E4E0), inverseOnSurface = Color(0xFF2D322F), inversePrimary = Color(0xFF1D5B4F),
 )
 
 /** Equal-width digits, so amounts line up in lists and do not jump while typing. */
