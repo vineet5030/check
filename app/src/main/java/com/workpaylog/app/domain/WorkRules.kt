@@ -3,11 +3,11 @@ package com.workpaylog.app.domain
 import java.util.Locale
 
 /** [halfDays] is the value of the day in half-day units, so totals stay exact. */
-enum class WorkStatus(val label: String, val halfDays: Int) {
-    FULL_DAY("Full day", 2),
-    HALF_DAY("Half day", 1),
-    OVERTIME("Overtime", 2),
-    OFF("Off", 0),
+enum class WorkStatus(val label: String, val hindi: String, val halfDays: Int) {
+    FULL_DAY("Full day", "पूरा दिन", 2),
+    HALF_DAY("Half day", "आधा दिन", 1),
+    OVERTIME("Overtime", "ओवरटाइम", 2),
+    OFF("Off", "छुट्टी", 0),
 }
 
 data class Totals(val halfDays: Int = 0, val minutes: Int = 0, val payMinor: Long = 0) {

@@ -12,6 +12,8 @@ data class NoteRow(
     val note: String,
 )
 
+data class NoteVisit(val date: LocalDate, val name: String, val seva: String, val amountMinor: Long, val received: Boolean)
+
 data class NoteJob(val name: String, val currency: String, val rows: List<NoteRow>)
 
 /** Builds the monthly note, as Markdown for the synced folder and as plain text for sharing. */
@@ -22,11 +24,11 @@ object MonthlyNote {
     fun fileName(month: YearMonth): String = month.atDay(1).format(Dates.FILE) + ".md"
     fun title(month: YearMonth): String = month.atDay(1).format(Dates.MONTH_YEAR) + " work log"
 
-    fun markdown(month: YearMonth, jobs: List<NoteJob>, updated: LocalDateTime): String = buildString {
+    fun markdown(month: YearMonth, jobs: List<NoteJob>, visits: List<NoteVisit>, updated: LocalDateTime): String = buildString {
         appendLine("# ${title(month)}")
         appendLine()
         val active = jobs.filter { it.rows.isNotEmpty() }
-        if (active.isEmpty()) appendLine("No entries this month.\n")
+        if (active.isEmpty() && visits.isEmpty()) appendLine("No entries this month.\n")
         active.forEach { job ->
             appendLine("## ${cell(job.name)}")
             appendLine()
@@ -43,13 +45,28 @@ object MonthlyNote {
             appendLine("**${summary(job)}**")
             appendLine()
         }
+        if (visits.isNotEmpty()) {
+            appendLine("## भक्त / Devotees")
+            appendLine()
+            appendLine("| Date | Name | Seva | Amount | Status |")
+            appendLine("|---|---|---|--:|---|")
+            visits.sortedBy { it.date }.forEach {
+                appendLine(
+                    "| ${it.date.format(Dates.WEEKDAY_DAY)} | ${cell(it.name)} | ${cell(it.seva)} " +
+                        "| ${Money.format(it.amountMinor, "INR")} | ${visitStatus(it)} |",
+                )
+            }
+            appendLine()
+            appendLine("**${visitSummary(visits)}**")
+            appendLine()
+        }
         append("_Updated ${updated.format(Dates.STAMP)}_")
     }
 
-    fun plainText(month: YearMonth, jobs: List<NoteJob>): String = buildString {
+    fun plainText(month: YearMonth, jobs: List<NoteJob>, visits: List<NoteVisit>): String = buildString {
         appendLine(title(month))
         val active = jobs.filter { it.rows.isNotEmpty() }
-        if (active.isEmpty()) appendLine("\nNo entries this month.")
+        if (active.isEmpty() && visits.isEmpty()) appendLine("\nNo entries this month.")
         active.forEach { job ->
             appendLine()
             appendLine(job.name)
@@ -59,6 +76,17 @@ object MonthlyNote {
                 appendLine(if (row.note.isBlank()) "" else " - ${oneLine(row.note)}")
             }
             appendLine(summary(job))
+        }
+        if (visits.isNotEmpty()) {
+            appendLine("\nDevotees")
+            visits.sortedBy { it.date }.forEach {
+                val status = visitStatus(it).let { s -> if (s.isEmpty()) "" else ", $s" }
+                appendLine(
+                    "${it.date.format(Dates.WEEKDAY_DAY)}: ${oneLine(it.name)}, ${oneLine(it.seva)}, " +
+                        Money.format(it.amountMinor, "INR") + status,
+                )
+            }
+            appendLine(visitSummary(visits))
         }
     }.trimEnd()
 
@@ -85,6 +113,16 @@ object MonthlyNote {
         val days = if (halfDays == 2) "1 day" else "${formatDays(halfDays)} days"
         return "Total: $days, ${Hours.format(job.rows.sumOf { it.minutes })}, " +
             Money.format(job.rows.sumOf { it.payMinor }, job.currency)
+    }
+
+    private fun visitStatus(visit: NoteVisit) =
+        if (visit.amountMinor == 0L) "" else if (visit.received) "Received" else "Due"
+
+    private fun visitSummary(visits: List<NoteVisit>): String {
+        val received = Money.format(visits.filter { it.received }.sumOf { it.amountMinor }, "INR")
+        val due = visits.filter { !it.received }.sumOf { it.amountMinor }
+        return "Devotees: ${visits.size}, received $received" +
+            if (due > 0) ", due ${Money.format(due, "INR")}" else ""
     }
 
     private fun oneLine(text: String) = text.trim().replace(Regex("""\s*\n\s*"""), " ")

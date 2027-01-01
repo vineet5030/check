@@ -103,7 +103,7 @@ class EditorViewModel(private val repository: WorkRepository) : ViewModel() {
                 // A new log on a day that already has one: show the saved one instead of a duplicate.
                 current.original == null -> _state.value = EditorState.of(current.profile, saved)
                 else -> change {
-                    it.copy(date = date, dateError = "${date.format(Dates.DAY_MONTH)} is already logged. Pick another day.")
+                    it.copy(date = date, dateError = "${date.format(Dates.DAY_MONTH)} पहले से दर्ज है। दूसरा दिन चुनें।")
                 }
             }
         }
@@ -159,7 +159,7 @@ class EditorViewModel(private val repository: WorkRepository) : ViewModel() {
             try {
                 onSaved(repository.save(entry))
             } catch (_: DateTakenException) {
-                change { it.copy(saving = false, dateError = "This day is already logged. Pick another day.") }
+                change { it.copy(saving = false, dateError = "यह दिन पहले से दर्ज है। दूसरा दिन चुनें।") }
             }
         }
     }

@@ -15,6 +15,8 @@ import androidx.room.RoomDatabase
 import androidx.room.TypeConverter
 import androidx.room.TypeConverters
 import androidx.room.Update
+import androidx.room.migration.Migration
+import androidx.sqlite.db.SupportSQLiteDatabase
 import com.workpaylog.app.domain.WorkStatus
 import java.time.LocalDate
 import kotlinx.coroutines.flow.Flow
@@ -57,6 +59,17 @@ data class WorkEntry(
     /** True when the payment was changed by hand for this day. */
     val payOverridden: Boolean = false,
     val note: String = "",
+)
+
+/** A devotee met on a day, with the payment that came with the visit, if any. Always in rupees. */
+@Entity(tableName = "visits", indices = [Index("date")])
+data class Visit(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val date: LocalDate,
+    val name: String,
+    val seva: String,
+    val amountMinor: Long,
+    val received: Boolean,
 )
 
 /** Which monthly notes still have to be written. Survives crashes and restarts. */
@@ -109,7 +122,7 @@ interface WorkDao {
     @Query("SELECT DISTINCT date FROM entries WHERE profileId = :profileId")
     suspend fun datesOf(profileId: Long): List<LocalDate>
 
-    @Query("SELECT DISTINCT date FROM entries")
+    @Query("SELECT date FROM entries UNION SELECT date FROM visits")
     suspend fun allDates(): List<LocalDate>
 
     @Insert suspend fun insertEntry(entry: WorkEntry): Long
@@ -117,6 +130,21 @@ interface WorkDao {
 
     @Query("DELETE FROM entries WHERE id = :id")
     suspend fun deleteEntry(id: Long)
+
+    @Query("SELECT * FROM visits ORDER BY date DESC, id DESC")
+    fun visits(): Flow<List<Visit>>
+
+    @Query("SELECT * FROM visits WHERE date BETWEEN :from AND :to ORDER BY date, id")
+    suspend fun visitsBetween(from: LocalDate, to: LocalDate): List<Visit>
+
+    @Query("SELECT * FROM visits WHERE id = :id")
+    suspend fun visit(id: Long): Visit?
+
+    @Insert suspend fun insertVisit(visit: Visit): Long
+    @Update suspend fun updateVisit(visit: Visit)
+
+    @Query("DELETE FROM visits WHERE id = :id")
+    suspend fun deleteVisit(id: Long)
 
     @Insert(onConflict = OnConflictStrategy.IGNORE)
     suspend fun addMonth(month: MonthSync)
@@ -134,13 +162,27 @@ interface WorkDao {
     fun dirtyCount(): Flow<Int>
 }
 
-@Database(entities = [Profile::class, WorkEntry::class, MonthSync::class], version = 1, exportSchema = true)
+@Database(entities = [Profile::class, WorkEntry::class, Visit::class, MonthSync::class], version = 2, exportSchema = true)
 @TypeConverters(Converters::class)
 abstract class WorkDatabase : RoomDatabase() {
     abstract fun dao(): WorkDao
 
     companion object {
         fun create(context: Context): WorkDatabase =
-            Room.databaseBuilder(context, WorkDatabase::class.java, "work-log.db").build()
+            Room.databaseBuilder(context, WorkDatabase::class.java, NAME).addMigrations(ADD_VISITS).build()
+
+        const val NAME = "work-log.db"
+
+        /** Version 1 had no devotees. Everything already saved stays as it is. */
+        private val ADD_VISITS = object : Migration(1, 2) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(
+                    "CREATE TABLE IF NOT EXISTS `visits` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, " +
+                        "`date` INTEGER NOT NULL, `name` TEXT NOT NULL, `seva` TEXT NOT NULL, " +
+                        "`amountMinor` INTEGER NOT NULL, `received` INTEGER NOT NULL)",
+                )
+                db.execSQL("CREATE INDEX IF NOT EXISTS `index_visits_date` ON `visits` (`date`)")
+            }
+        }
     }
 }

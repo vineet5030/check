@@ -7,7 +7,7 @@ import java.time.format.DateTimeFormatter
 import java.time.temporal.TemporalAdjusters
 import java.util.Locale
 
-enum class PeriodType(val label: String) { WEEK("Week"), MONTH("Month"), CUSTOM("Custom") }
+enum class PeriodType(val label: String) { WEEK("हफ्ता"), MONTH("महीना"), CUSTOM("तारीख चुनें") }
 
 /** An inclusive date range that the Records screen totals up. */
 data class Period(val type: PeriodType, val from: LocalDate, val to: LocalDate) {
@@ -44,6 +44,10 @@ object Dates {
     val DAY_MONTH_YEAR: DateTimeFormatter = pattern("d MMM yyyy")
     val WEEKDAY_DAY: DateTimeFormatter = pattern("EEE d MMM")
     val FULL: DateTimeFormatter = pattern("EEEE, d MMMM")
+    val FULL_HI: DateTimeFormatter = DateTimeFormatter.ofPattern("EEEE, d MMMM", Locale.forLanguageTag("hi-IN"))
+    val WEEKDAY_HI: DateTimeFormatter = DateTimeFormatter.ofPattern("EEE", Locale.forLanguageTag("hi-IN"))
+    val MONTH_SHORT: DateTimeFormatter = pattern("MMM")
+    val MONTH_YEAR_SHORT: DateTimeFormatter = pattern("MMM yyyy")
     val FILE: DateTimeFormatter = pattern("yyyy-MM MMMM")
     val STAMP: DateTimeFormatter = pattern("d MMM yyyy, HH:mm")
 }

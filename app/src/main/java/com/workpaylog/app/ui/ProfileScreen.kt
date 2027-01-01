@@ -4,7 +4,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
@@ -14,17 +13,16 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material3.Button
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExposedDropdownMenuAnchorType
 import androidx.compose.material3.ExposedDropdownMenuBox
 import androidx.compose.material3.ExposedDropdownMenuDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -32,6 +30,8 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
@@ -55,6 +55,8 @@ import kotlinx.coroutines.launch
 
 data class ProfileForm(
     val id: Long = 0,
+    /** Asked only on first launch. */
+    val person: String = "",
     val name: String = "",
     val rate: String = "",
     val currency: String = "INR",
@@ -96,6 +98,7 @@ class ProfileViewModel(private val repository: WorkRepository, private val setti
         val form = _form.value?.takeIf { it.valid } ?: return
         edit { it.copy(saving = true) }
         viewModelScope.launch {
+            if (form.person.isNotBlank()) settings.setUserName(form.person.trim())
             val id = repository.saveProfile(
                 Profile(form.id, form.name.trim(), form.currency, form.rateMinor!!, form.minutes!!, form.overtimePercent!!),
             )
@@ -139,7 +142,8 @@ fun ProfileScreen(
 
     Column(Modifier.fillMaxSize().then(if (firstRun) Modifier.safeDrawingPadding() else Modifier.imePadding())) {
         if (!firstRun) TopAppBar(
-            title = { Text(if (profileId == 0L) "Add a job" else "Edit job") },
+            title = { Text(if (profileId == 0L) "नया काम" else "काम बदलें") },
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = Color.Transparent),
             navigationIcon = {
                 IconButton(onClick = onDone) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") }
             },
@@ -150,43 +154,46 @@ fun ProfileScreen(
             },
         )
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(ScreenPadding),
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
             if (firstRun) {
-                Text("Set up your job", style = MaterialTheme.typography.headlineSmall)
-                Text("These are the defaults for each day. You can change any single day later.")
+                Greeting("अपना काम जोड़ें / Set up your work")
+                Field("आपका नाम / Your name", form.person, false, tag = "setup-person", capitalize = true) { v ->
+                    viewModel.edit { it.copy(person = v.take(40)) }
+                }
             }
-            Field("Job or client name", form.name, form.name.isBlank() && form.name.isNotEmpty(), capitalize = true) { v ->
+            Field("काम का नाम / Job name", form.name, false, tag = "setup-job", capitalize = true) { v ->
                 viewModel.edit { it.copy(name = v.take(60)) }
             }
             CurrencyField(form) { code -> viewModel.edit { it.copy(currency = code) } }
             Field(
-                "Payment per full day", form.rate, form.rate.isNotEmpty() && form.rateMinor == null,
-                keyboard = KeyboardType.Decimal, prefix = Money.symbol(form.currency),
-                help = if (profileId != 0L) "Applies to days you log from now on" else null,
+                "पूरे दिन का वेतन / Pay per day", form.rate, form.rate.isNotEmpty() && form.rateMinor == null,
+                tag = "setup-rate", keyboard = KeyboardType.Decimal, prefix = Money.symbol(form.currency),
+                help = if (profileId != 0L) "अब से दर्ज होने वाले दिनों पर लागू होगा" else null,
             ) { v -> viewModel.edit { it.copy(rate = v.take(14)) } }
             Field(
-                "Standard hours per day", form.hours, form.hours.isNotEmpty() && form.minutes == null,
-                help = "For example 8, 8.5 or 8:30",
+                "रोज़ के घंटे / Hours per day", form.hours, form.hours.isNotEmpty() && form.minutes == null,
+                help = "जैसे 8, 8.5 या 8:30",
             ) { v -> viewModel.edit { it.copy(hours = v.take(5)) } }
             Field(
-                "Overtime rate", form.overtime, form.overtimePercent == null,
+                "ओवरटाइम दर / Overtime rate", form.overtime, form.overtimePercent == null,
                 keyboard = KeyboardType.Number, suffix = "%",
-                help = "100% pays extra hours at your normal hourly rate, 200% pays double",
+                help = "100% = सामान्य घंटे की दर, 200% = दोगुना",
             ) { v -> viewModel.edit { it.copy(overtime = v.filter(Char::isDigit).take(4)) } }
         }
-        Button(
-            onClick = { viewModel.save { if (firstRun) viewModel.reset() else onDone() } },
+        MainButton(
+            if (firstRun) "शुरू करें / Start" else "सेव करें / Save",
+            { viewModel.save { if (firstRun) viewModel.reset() else onDone() } },
+            Modifier.fillMaxWidth().padding(16.dp).testTag("save-job"),
             enabled = form.valid,
-            modifier = Modifier.fillMaxWidth().padding(ScreenPadding).heightIn(min = 56.dp),
-        ) { Text(if (firstRun) "Start logging" else "Save job") }
+        )
     }
 
     if (askDelete) ConfirmDialog(
-        title = "Delete ${form.name}?",
-        text = "Every day logged for this job will be deleted from the app and from your monthly notes. This cannot be undone.",
-        action = "Delete job",
+        title = "${form.name} को हटाएं?",
+        text = "इस काम के सभी दिन ऐप और नोट से हट जाएंगे। यह वापस नहीं आएगा।\nThis cannot be undone.",
+        action = "हटाएं / Delete",
         onConfirm = { viewModel.delete(onDone) },
         onDismiss = { askDelete = false },
     )
@@ -202,6 +209,7 @@ private fun Field(
     suffix: String? = null,
     help: String? = null,
     capitalize: Boolean = false,
+    tag: String = "",
     onChange: (String) -> Unit,
 ) {
     OutlinedTextField(
@@ -217,7 +225,7 @@ private fun Field(
             keyboardType = keyboard,
             capitalization = if (capitalize) KeyboardCapitalization.Words else KeyboardCapitalization.None,
         ),
-        modifier = Modifier.fillMaxWidth(),
+        modifier = Modifier.fillMaxWidth().testTag(tag),
     )
 }
 
@@ -230,9 +238,9 @@ private fun CurrencyField(form: ProfileForm, onPick: (String) -> Unit) {
             onValueChange = {},
             readOnly = true,
             enabled = !form.currencyLocked,
-            label = { Text("Currency") },
+            label = { Text("मुद्रा / Currency") },
             supportingText = if (form.currencyLocked) {
-                { Text("Fixed once days are logged. Add another job for a different currency.") }
+                { Text("दिन दर्ज होने के बाद मुद्रा नहीं बदलती। दूसरी मुद्रा के लिए नया काम जोड़ें।") }
             } else null,
             trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(open) },
             modifier = Modifier.fillMaxWidth()

@@ -73,6 +73,7 @@ class DomainTest {
                 NoteJob("Acme", "INR", listOf(row(2, WorkStatus.HALF_DAY, 240, 75_000, "a|b\nc"), row(1, WorkStatus.FULL_DAY, 480, 150_000))),
                 NoteJob("Unused", "USD", emptyList()),
             ),
+            emptyList(),
             now,
         )
         val rows = text.lines().filter { it.startsWith("| Fri") || it.startsWith("| Sat") }
@@ -96,7 +97,7 @@ class DomainTest {
 
     @Test fun aNoteCannotBreakTheMarkers() {
         val end = MonthlyNote.merge(null, "x").lines().last { it.isNotBlank() }
-        val block = MonthlyNote.markdown(jan, listOf(NoteJob("A", "INR", listOf(row(1, WorkStatus.FULL_DAY, 480, 1, end)))), now)
+        val block = MonthlyNote.markdown(jan, listOf(NoteJob("A", "INR", listOf(row(1, WorkStatus.FULL_DAY, 480, 1, end)))), emptyList(), now)
         val once = MonthlyNote.merge(null, block)
         assertEquals(once, MonthlyNote.merge(once, block))
     }
@@ -105,5 +106,49 @@ class DomainTest {
         assertEquals("Work & Payment Log", cleanFolderName(" Work & Payment Log "))
         assertEquals("AB", cleanFolderName("A/B:"))
         assertNull(cleanFolderName(" ../ "))
+    }
+
+    @Test fun upiLinks() {
+        assertEquals("upi://pay?pa=a.b-1@okbank&pn=Ram%20Das&am=1250.50&cu=INR", Upi.link("a.b-1@okbank", "Ram Das", 125_050))
+        assertEquals("upi://pay?pa=ab@upi&pn=ab%40upi&cu=INR", Upi.link("ab@upi", "", null))
+        assertTrue(Upi.isValid("9876543210@ybl"))
+        listOf("", "name", "a@b", "x y@upi", "name@", "a&am=1@upi", "name@bank.com").forEach { assertFalse(it, Upi.isValid(it)) }
+    }
+
+    @Test fun streakSkipsSundaysOnly() {
+        val friday = LocalDate.of(2027, 1, 1)
+        val days = (1L..10L).map { friday.minusDays(it) }.filter { it.dayOfWeek.value != 7 }.associateWith { WorkStatus.FULL_DAY }
+        assertEquals(9, Progress.streak(days, friday))
+        assertEquals(10, Progress.streak(days + (friday to WorkStatus.HALF_DAY), friday))
+        assertEquals(2, Progress.streak(days + (friday.minusDays(3) to WorkStatus.OFF), friday))
+        assertEquals(0, Progress.streak(emptyMap(), friday))
+        assertEquals(0, Progress.streak(emptyMap(), LocalDate.of(2027, 1, 4)))
+    }
+
+    @Test fun hoursBarsAddUpToTheTotal() {
+        val minutes = (0L..120L).associate { LocalDate.of(2026, 11, 20).plusDays(it) to 60 }
+        listOf(
+            Period.week(LocalDate.of(2027, 1, 1)) to 7,
+            Period.month(jan) to 5,
+            Period.custom(LocalDate.of(2026, 12, 1), LocalDate.of(2026, 12, 10)) to 10,
+            Period.custom(LocalDate.of(2026, 11, 20), LocalDate.of(2027, 3, 5)) to 5,
+        ).forEach { (period, bars) ->
+            val result = Progress.bars(period, minutes)
+            assertEquals(bars, result.size)
+            assertEquals(minutes.filterKeys { it in period.from..period.to }.values.sum(), result.sumOf { it.minutes })
+        }
+    }
+
+    @Test fun visitsGoIntoTheNote() {
+        val visits = listOf(
+            NoteVisit(jan.atDay(2), "राहुल", "फूल", 50_100, true),
+            NoteVisit(jan.atDay(1), "A|B", "भोग", 11_000, false),
+            NoteVisit(jan.atDay(3), "Mohan", "आरती", 0, true),
+        )
+        val text = MonthlyNote.markdown(jan, emptyList(), visits, now)
+        assertTrue(text.contains("| Fri 1 Jan | A\\|B | भोग | ₹110 | Due |\n| Sat 2 Jan | राहुल | फूल | ₹501 | Received |"))
+        assertTrue(text.contains("**Devotees: 3, received ₹501, due ₹110**"))
+        assertFalse(text.contains("No entries"))
+        assertTrue(MonthlyNote.plainText(jan, emptyList(), visits).endsWith("Devotees: 3, received ₹501, due ₹110"))
     }
 }

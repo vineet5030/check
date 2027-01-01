@@ -14,6 +14,11 @@ data class SettingsState(
     val folderName: String,
     val selectedProfileId: Long,
     val confirmations: Boolean,
+    val userName: String,
+    val upiId: String,
+    /** Index into the QR colours on the profile screen. */
+    val qrStyle: Int,
+    val appLock: Boolean,
 )
 
 class Settings(context: Context) {
@@ -26,6 +31,11 @@ class Settings(context: Context) {
     fun selectProfile(id: Long) = save { putLong("profile", id) }
     fun setConfirmations(on: Boolean) = save { putBoolean("confirmations", on) }
 
+    fun setUserName(name: String) = save { putString("name", name) }
+    fun setUpiId(id: String) = save { putString("upi", id) }
+    fun setQrStyle(index: Int) = save { putInt("qr", index) }
+    fun setAppLock(on: Boolean) = save { putBoolean("lock", on) }
+
     private fun save(change: android.content.SharedPreferences.Editor.() -> Unit) {
         prefs.edit(action = change)
         _state.value = read()
@@ -36,6 +46,10 @@ class Settings(context: Context) {
         folderName = prefs.getString("folder", null) ?: DEFAULT_FOLDER,
         selectedProfileId = prefs.getLong("profile", 0),
         confirmations = prefs.getBoolean("confirmations", true),
+        userName = prefs.getString("name", null).orEmpty(),
+        upiId = prefs.getString("upi", null).orEmpty(),
+        qrStyle = prefs.getInt("qr", 0),
+        appLock = prefs.getBoolean("lock", true),
     )
 
     companion object {

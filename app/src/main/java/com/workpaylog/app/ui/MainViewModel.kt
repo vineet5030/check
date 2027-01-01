@@ -1,6 +1,7 @@
 package com.workpaylog.app.ui
 
 import android.net.Uri
+import android.os.SystemClock
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider.AndroidViewModelFactory.Companion.APPLICATION_KEY
 import androidx.lifecycle.viewModelScope
@@ -10,10 +11,12 @@ import com.workpaylog.app.WorkLogApp
 import com.workpaylog.app.data.NotesResult
 import com.workpaylog.app.data.Profile
 import com.workpaylog.app.data.Settings
+import com.workpaylog.app.data.Visit
 import com.workpaylog.app.data.WorkEntry
 import com.workpaylog.app.data.WorkRepository
 import com.workpaylog.app.domain.Dates
 import com.workpaylog.app.domain.Period
+import com.workpaylog.app.domain.Progress
 import com.workpaylog.app.domain.Totals
 import com.workpaylog.app.domain.WorkRules
 import com.workpaylog.app.domain.WorkStatus
@@ -35,9 +38,15 @@ data class HomeState(
     val profile: Profile,
     val today: LocalDate,
     val todayEntry: WorkEntry?,
-    val week: Totals,
-    val month: Totals,
-)
+    /** The month shown in the calendar, with its days, totals and devotees. */
+    val month: YearMonth,
+    val entries: List<WorkEntry>,
+    val visits: List<Visit>,
+) {
+    val totals = entries.totals()
+}
+
+data class StreakState(val days: Int = 0, val recent: Map<LocalDate, WorkStatus> = emptyMap())
 
 data class RecordsState(val period: Period, val entries: List<WorkEntry>) {
     val totals = entries.totals()
@@ -63,9 +72,19 @@ fun Profile.newEntry(date: LocalDate, status: WorkStatus): WorkEntry {
 }
 
 class MainViewModel(private val repository: WorkRepository, private val settings: Settings) : ViewModel() {
-    private val today = MutableStateFlow(LocalDate.now())
+    private val _today = MutableStateFlow(LocalDate.now())
+    val today: StateFlow<LocalDate> = _today
+    private val shownMonth = MutableStateFlow(YearMonth.now())
     private val messages = Channel<Message>(Channel.BUFFERED)
-    private val period = MutableStateFlow(Period.month(YearMonth.now()))
+    private val period = MutableStateFlow(Period.week(LocalDate.now()))
+
+    private var saving = false
+    private var leftAt: Long? = null
+    private val _locked = MutableStateFlow(settings.state.value.appLock)
+    val locked: StateFlow<Boolean> = _locked
+
+    val visits: StateFlow<List<Visit>> =
+        repository.visits.stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
 
     val messageFlow = messages.receiveAsFlow()
     val settingsState = settings.state
@@ -78,20 +97,31 @@ class MainViewModel(private val repository: WorkRepository, private val settings
         list?.firstOrNull { it.id == s.selectedProfileId } ?: list?.firstOrNull()
     }.stateIn(viewModelScope, SharingStarted.Eagerly, null)
 
-    val home: StateFlow<HomeState?> = combine(profile, today, ::Pair).flatMapLatest { (profile, day) ->
+    val home: StateFlow<HomeState?> = combine(profile, today, shownMonth, ::Triple).flatMapLatest { (profile, day, month) ->
         if (profile == null) return@flatMapLatest flowOf(null)
-        val week = Period.week(day)
-        val month = Period.month(YearMonth.from(day))
-        repository.entries(profile.id, minOf(week.from, month.from), maxOf(week.to, month.to)).map { entries ->
+        val shown = Period.month(month)
+        combine(
+            repository.entries(profile.id, minOf(shown.from, day), maxOf(shown.to, day)),
+            visits,
+        ) { entries, visits ->
             HomeState(
                 profile = profile,
                 today = day,
                 todayEntry = entries.firstOrNull { it.date == day },
-                week = entries.filter { it.date in week.from..week.to }.totals(),
-                month = entries.filter { it.date in month.from..month.to }.totals(),
+                month = month,
+                entries = entries.filter { it.date in shown.from..shown.to },
+                visits = visits.filter { it.date in shown.from..shown.to },
             )
         }
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
+    val streak: StateFlow<StreakState> = combine(profile, today, ::Pair).flatMapLatest { (profile, day) ->
+        if (profile == null) return@flatMapLatest flowOf(StreakState())
+        repository.entries(profile.id, LocalDate.of(2000, 1, 1), day).map { entries ->
+            val days = entries.associate { it.date to it.status }
+            StreakState(Progress.streak(days, day), days.filterKeys { it > day.minusDays(15) })
+        }
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), StreakState())
 
     val records: StateFlow<RecordsState> = combine(profile, period, ::Pair).flatMapLatest { (profile, p) ->
         if (profile == null) flowOf(RecordsState(p, emptyList()))
@@ -107,8 +137,33 @@ class MainViewModel(private val repository: WorkRepository, private val settings
         )
 
     fun refresh() {
-        today.value = LocalDate.now()
+        val now = LocalDate.now()
+        if (now != _today.value) {
+            _today.value = now
+            shownMonth.value = YearMonth.from(now)
+        }
         viewModelScope.launch { repository.syncNotes() }
+    }
+
+    fun shiftMonth(steps: Long) {
+        val next = shownMonth.value.plusMonths(steps)
+        if (next <= YearMonth.from(_today.value)) shownMonth.value = next
+    }
+
+    fun setUserName(name: String) = settings.setUserName(name)
+    fun setUpiId(id: String) = settings.setUpiId(id)
+    fun setQrStyle(index: Int) = settings.setQrStyle(index)
+    fun setAppLock(on: Boolean) = settings.setAppLock(on)
+
+    fun unlock() { _locked.value = false }
+
+    fun onBackground() { leftAt = SystemClock.elapsedRealtime() }
+
+    /** Locks again after two minutes away; shorter trips, such as to the folder picker, do not. */
+    fun onForeground() {
+        val away = leftAt?.let { SystemClock.elapsedRealtime() - it } ?: 0
+        if (away > RELOCK_AFTER_MS && settings.state.value.appLock) _locked.value = true
+        refresh()
     }
 
     fun show(message: String) { messages.trySend(Message(message)) }
@@ -118,9 +173,14 @@ class MainViewModel(private val repository: WorkRepository, private val settings
 
     fun quickLog(status: WorkStatus) {
         val state = home.value ?: return
-        if (state.todayEntry != null) return
+        if (state.todayEntry != null || saving) return
+        saving = true // a second tap must not save and announce the day twice
         viewModelScope.launch {
-            val saved = repository.save(state.profile.newEntry(state.today, status))
+            val saved = try {
+                repository.save(state.profile.newEntry(state.today, status))
+            } finally {
+                saving = false
+            }
             messages.send(Message(savedMessage(saved), undo = saved))
         }
     }
@@ -128,7 +188,7 @@ class MainViewModel(private val repository: WorkRepository, private val settings
     fun delete(entry: WorkEntry) {
         viewModelScope.launch {
             repository.delete(entry)
-            messages.send(Message("${entry.date.format(Dates.WEEKDAY_DAY)} removed"))
+            messages.send(Message("${entry.date.format(Dates.WEEKDAY_DAY)} हटाया गया"))
         }
     }
 
@@ -144,8 +204,8 @@ class MainViewModel(private val repository: WorkRepository, private val settings
     private fun notesAction(action: suspend () -> NotesResult) {
         viewModelScope.launch {
             val text = when (val result = action()) {
-                is NotesResult.UpToDate -> "Notes folder is up to date"
-                NotesResult.NotConnected -> "Saved. Choose a location to start writing notes."
+                is NotesResult.UpToDate -> "नोट फ़ोल्डर तैयार है"
+                NotesResult.NotConnected -> "सेव हुआ। नोट के लिए जगह चुनें।"
                 is NotesResult.Failed -> result.reason
             }
             messages.send(Message(text))
@@ -154,14 +214,16 @@ class MainViewModel(private val repository: WorkRepository, private val settings
 
     private fun savedMessage(entry: WorkEntry): String {
         val note = when (repository.notesResult.value) {
-            is NotesResult.UpToDate -> ", note updated"
+            is NotesResult.UpToDate -> ", नोट अपडेट हुआ"
             NotesResult.NotConnected -> ""
-            is NotesResult.Failed -> ", note not updated yet"
+            is NotesResult.Failed -> ", नोट अभी अपडेट नहीं हुआ"
         }
-        return "${entry.date.format(Dates.WEEKDAY_DAY)} saved$note"
+        return "${entry.date.format(Dates.WEEKDAY_DAY)} सेव हुआ$note"
     }
 
     companion object {
+        private const val RELOCK_AFTER_MS = 120_000L
+
         val Factory = viewModelFactory {
             initializer {
                 val app = this[APPLICATION_KEY] as WorkLogApp

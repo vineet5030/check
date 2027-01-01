@@ -7,7 +7,6 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
@@ -19,7 +18,6 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -30,6 +28,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TimePicker
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.rememberTimePickerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -42,6 +41,8 @@ import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -72,7 +73,8 @@ fun EditorScreen(
     val scroll = rememberScrollState()
     Column(Modifier.fillMaxSize().imePadding()) {
         TopAppBar(
-            title = { Text(if (state.original == null) "Log a day" else "Edit day") },
+            title = { Text(if (state.original == null) "दिन दर्ज करें" else "दिन बदलें") },
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = Color.Transparent),
             navigationIcon = {
                 IconButton(onClick = onClose) { Icon(Icons.Filled.Close, contentDescription = "Close without saving") }
             },
@@ -83,13 +85,13 @@ fun EditorScreen(
             },
         )
         Column(
-            Modifier.weight(1f).verticalScroll(scroll).padding(ScreenPadding),
+            Modifier.weight(1f).verticalScroll(scroll).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(20.dp),
         ) {
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 OutlinedButton(onClick = { pickDate = true }) {
                     Icon(Icons.Filled.DateRange, contentDescription = null, Modifier.padding(end = 8.dp))
-                    Text(state.date.format(Dates.FULL))
+                    Text(state.date.format(Dates.FULL_HI))
                 }
                 state.dateError?.let { Text(it, color = MaterialTheme.colorScheme.error) }
             }
@@ -98,7 +100,7 @@ fun EditorScreen(
                     FilterChip(
                         selected = state.status == it,
                         onClick = { viewModel.setStatus(it) },
-                        label = { Text(it.label) },
+                        label = { Text(it.hindi) },
                     )
                 }
             }
@@ -106,25 +108,22 @@ fun EditorScreen(
             PayInput(state, viewModel)
             NoteInput(state.note, scroll, viewModel::setNote)
         }
-        Button(
-            onClick = { viewModel.save(onSaved) },
+        val minutes = state.minutes
+        val pay = state.pay
+        MainButton(
+            if (minutes == null || pay == null) "सेव करें / Save"
+            else "सेव करें  ${Hours.format(minutes)}, ${Money.format(pay, state.profile.currency)}",
+            { viewModel.save(onSaved) },
+            Modifier.fillMaxWidth().padding(16.dp).testTag("save-day"),
             enabled = state.canSave,
-            modifier = Modifier.fillMaxWidth().padding(ScreenPadding).heightIn(min = 56.dp),
-        ) {
-            val minutes = state.minutes
-            val pay = state.pay
-            Text(
-                if (minutes == null || pay == null) "Save"
-                else "Save ${Hours.format(minutes)}, ${Money.format(pay, state.profile.currency)}",
-            )
-        }
+        )
     }
 
     if (pickDate) PickDate(state.date, viewModel::setDate) { pickDate = false }
     if (askDelete) ConfirmDialog(
-        title = "Delete this day?",
-        text = "${state.original?.date?.format(Dates.FULL)} will be removed from your records and from the monthly note.",
-        action = "Delete",
+        title = "यह दिन हटाएं?",
+        text = "${state.original?.date?.format(Dates.FULL_HI)} का हिसाब ऐप और महीने के नोट दोनों से हट जाएगा।",
+        action = "हटाएं / Delete",
         onConfirm = { state.original?.let(onDelete) },
         onDismiss = { askDelete = false },
     )
@@ -144,8 +143,8 @@ private fun NoteInput(note: String, scroll: ScrollState, onChange: (String) -> U
     OutlinedTextField(
         value = note,
         onValueChange = onChange,
-        label = { Text("Note (optional)") },
-        modifier = Modifier.fillMaxWidth().onFocusChanged { focused = it.isFocused },
+        label = { Text("नोट / Note") },
+        modifier = Modifier.fillMaxWidth().testTag("day-note").onFocusChanged { focused = it.isFocused },
         maxLines = 4,
     )
 }
@@ -154,8 +153,8 @@ private fun NoteInput(note: String, scroll: ScrollState, onChange: (String) -> U
 private fun HoursInput(state: EditorState, viewModel: EditorViewModel) {
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            FilterChip(!state.useTimes, { viewModel.setUseTimes(false) }, { Text("Total hours") })
-            FilterChip(state.useTimes, { viewModel.setUseTimes(true) }, { Text("Start and end time") })
+            FilterChip(!state.useTimes, { viewModel.setUseTimes(false) }, { Text("कुल घंटे") })
+            FilterChip(state.useTimes, { viewModel.setUseTimes(true) }, { Text("शुरू और खत्म का समय") })
         }
         if (state.useTimes) {
             FlowRow(
@@ -163,12 +162,12 @@ private fun HoursInput(state: EditorState, viewModel: EditorViewModel) {
                 verticalArrangement = Arrangement.spacedBy(8.dp),
                 itemVerticalAlignment = Alignment.CenterVertically,
             ) {
-                TimeButton("Start", state.start, viewModel::setStart)
-                TimeButton("End", state.end, viewModel::setEnd)
+                TimeButton("शुरू", state.start, viewModel::setStart)
+                TimeButton("खत्म", state.end, viewModel::setEnd)
                 OutlinedTextField(
                     value = state.breakText,
                     onValueChange = viewModel::setBreak,
-                    label = { Text("Break (min)") },
+                    label = { Text("आराम (मिनट)") },
                     singleLine = true,
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
                     modifier = Modifier.width(128.dp),
@@ -176,9 +175,9 @@ private fun HoursInput(state: EditorState, viewModel: EditorViewModel) {
             }
             val minutes = state.minutes
             when {
-                minutes == null -> Text("The break is longer than the shift.", color = MaterialTheme.colorScheme.error)
-                state.end <= state.start -> Text("${Hours.format(minutes)} worked, ending the next day")
-                else -> Text("${Hours.format(minutes)} worked")
+                minutes == null -> Text("आराम का समय काम से ज़्यादा है।", color = MaterialTheme.colorScheme.error)
+                state.end <= state.start -> Text("${Hours.format(minutes)} काम, अगले दिन खत्म")
+                else -> Text("${Hours.format(minutes)} काम")
             }
         } else {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -186,7 +185,7 @@ private fun HoursInput(state: EditorState, viewModel: EditorViewModel) {
                 OutlinedTextField(
                     value = state.hoursText,
                     onValueChange = viewModel::setHours,
-                    label = { Text("Hours") },
+                    label = { Text("घंटे / Hours") },
                     singleLine = true,
                     isError = state.minutes == null,
                     modifier = Modifier.weight(1f),
@@ -194,7 +193,7 @@ private fun HoursInput(state: EditorState, viewModel: EditorViewModel) {
                 OutlinedButton(onClick = { viewModel.stepHours(30) }) { Text("+30m") }
             }
             if (state.minutes == null) {
-                Text("Enter up to 24 hours, like 8, 8.5 or 8:30.", color = MaterialTheme.colorScheme.error)
+                Text("24 घंटे तक लिखें, जैसे 8, 8.5 या 8:30", color = MaterialTheme.colorScheme.error)
             }
         }
     }
@@ -207,18 +206,18 @@ private fun PayInput(state: EditorState, viewModel: EditorViewModel) {
         OutlinedTextField(
             value = state.payText,
             onValueChange = viewModel::setPay,
-            label = { Text("Payment for this day") },
+            label = { Text("इस दिन का वेतन / Payment") },
             prefix = { Text(Money.symbol(currency)) },
             singleLine = true,
             isError = state.pay == null,
             supportingText = {
-                Text(if (state.pay == null) "Enter an amount, like 1500" else "Default: ${Money.format(state.defaultPay, currency)}")
+                Text(if (state.pay == null) "रकम लिखें, जैसे 1500" else "तय वेतन: ${Money.format(state.defaultPay, currency)}")
             },
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-            modifier = Modifier.fillMaxWidth(),
+            modifier = Modifier.fillMaxWidth().testTag("day-pay"),
         )
         if (state.payOverridden && state.pay != state.defaultPay) {
-            TextButton(onClick = viewModel::resetPay) { Text("Use default payment") }
+            TextButton(onClick = viewModel::resetPay) { Text("तय वेतन लगाएं") }
         }
     }
 }
@@ -231,12 +230,12 @@ private fun TimeButton(label: String, minute: Int, onPick: (Int) -> Unit) {
         val picker = rememberTimePickerState(minute / 60, minute % 60)
         AlertDialog(
             onDismissRequest = { open = false },
-            title = { Text("$label time") },
+            title = { Text("$label का समय") },
             text = { TimePicker(picker) },
             confirmButton = {
-                TextButton(onClick = { open = false; onPick(picker.hour * 60 + picker.minute) }) { Text("Set") }
+                TextButton(onClick = { open = false; onPick(picker.hour * 60 + picker.minute) }) { Text("ठीक है") }
             },
-            dismissButton = { TextButton(onClick = { open = false }) { Text("Cancel") } },
+            dismissButton = { TextButton(onClick = { open = false }) { Text("रद्द करें") } },
         )
     }
 }
