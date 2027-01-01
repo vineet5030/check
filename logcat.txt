@@ -1,0 +1,171 @@
+--------- beginning of system
+01-01 12:30:48.953   525  3235 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+--------- beginning of main
+01-01 12:30:49.015  5754  6020 E constellation: [api_verify_phone_operation] Failed to generate Client Signature
+01-01 12:30:49.015  5754  6020 E constellation: acwp: Stored private key deleted
+01-01 12:30:49.015  5754  6020 E constellation: 	at acos.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-01 12:30:49.015  5754  6020 E constellation: 	at acos.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 12:30:49.015  5754  6020 E constellation: 	at acoa.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+01-01 12:30:49.015  5754  6020 E constellation: 	at acoa.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+01-01 12:30:49.015  5754  6020 E constellation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 12:30:49.015  5754  6020 E constellation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+01-01 12:30:49.015  5754  6020 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-01 12:30:49.015  5754  6020 E constellation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-01 12:30:49.015  5754  6020 E constellation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+01-01 12:30:49.015  5754  6020 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 12:30:49.015  5754  6020 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 12:30:49.015  5754  6020 E constellation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 12:30:49.015  5754  6020 E constellation: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 12:30:49.016  2978  3184 W DialerVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.VerifiedNumberProvider.lambda$getConstellationResponse$1:155 Failed to get constellation token.
+01-01 12:30:49.016  2978  3184 W DialerVerifiedNumberProvider: nkq: 5004: 
+01-01 12:30:49.016  2978  3184 W DialerVerifiedNumberProvider: 	at nov.au(PG:1)
+01-01 12:30:49.016  2978  3184 W DialerVerifiedNumberProvider: 	at nnf.g(PG:2)
+01-01 12:30:49.016  2978  3184 W DialerVerifiedNumberProvider: 	at npo.a(Unknown Source:2)
+01-01 12:30:49.016  2978  3184 W DialerVerifiedNumberProvider: 	at npy.dm(PG:9)
+01-01 12:30:49.016  2978  3184 W DialerVerifiedNumberProvider: 	at ncz.onTransact(PG:4)
+01-01 12:30:49.016  2978  3184 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+01-01 12:30:49.016  2978  3184 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransact(Binder.java:1275)
+01-01 12:30:49.019  2978  3205 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5004
+01-01 12:30:49.985   525   553 E system_server: No package ID 7f found for resource ID 0x7f080107.
+01-01 12:30:49.985   525   553 E system_server: No package ID 7f found for resource ID 0x7f150560.
+01-01 12:30:50.486  5669  5822 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 12:30:50.491  5669  5822 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 12:30:50.973  1513  1513 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+01-01 12:30:51.017   829   829 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@265821484 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@76567c1
+01-01 12:30:51.468   525   615 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+01-01 12:30:51.485  5754  6728 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+01-01 12:30:51.487  5754  6728 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+01-01 12:30:51.488  5754  6720 W Vision  : Request for optional module download of ocr failed. Request again.
+01-01 12:30:51.489  5754  6720 W Vision  : Would have logged:
+01-01 12:30:51.489  5754  6720 W Vision  : # dsae@37884fe7
+01-01 12:30:52.494  3118  6739 W DG      : [flow devicekey] DroidGuardRunner.newVmProcessForFastSignalCollection(): Fast program not found [CONTEXT service_id=25 ]
+01-01 12:30:52.648  3118  6739 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-01 12:30:52.648  3118  6739 W libc    : Access denied finding property "service.adb.tls.port"
+01-01 12:30:52.644  3118  3118 W binder:3118_8: type=1400 audit(0.0:151): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+01-01 12:30:52.644  3118  3118 W binder:3118_8: type=1400 audit(0.0:152): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+01-01 12:30:52.797  3118  6739 W SystemServiceRegistry: No service published for: persistent_data_block
+01-01 12:30:52.883  5669  5822 W GmsUrlRequestImpl: Content-Type header is overwritten.
+01-01 12:30:52.942  5669  5822 W GLSUser : [AppCertManager] Exception while requesting key: 
+01-01 12:30:52.942  5669  5822 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at dlnv.s(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at dlnv.get(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at oub.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at otz.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at otu.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at otx.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at lzq.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at java.lang.Thread.run(Thread.java:1012)
+01-01 12:30:52.942  5669  5822 W GLSUser : Caused by: avvw: Parse Proto Exception.
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at avxk.onSucceeded(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at jf.onSucceeded(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):0)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at ie.run(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):4)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	... 6 more
+01-01 12:30:52.942  5669  5822 W GLSUser : Caused by: dzfz: Protocol message contained an invalid tag (zero).
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at dzdb.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):13)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at dzha.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):47)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at dzha.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):45)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at dzfd.A(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at dzex.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at dzcx.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at dzcx.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at dzcx.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at avwn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 12:30:52.942  5669  5822 W GLSUser : 	... 9 more
+01-01 12:30:52.997  1044  1044 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+01-01 12:30:53.028  1044  1044 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.app.Activity$$ExternalSyntheticLambda0@b53a04e
+01-01 12:30:53.053   829   829 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@d3b5000
+01-01 12:30:53.061   829   863 W Looper  : Slow dispatch took 43ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@a53db9f m=0
+01-01 12:30:53.066   525   991 W InputManager-JNI: Input channel object '5ffd9b3 BiometricPrompt (client)' was disposed without first being removed with the input manager!
+01-01 12:30:53.071   525  1216 W InputManager-JNI: Input channel object '353f26c com.android.settings/com.android.settings.password.ConfirmDeviceCredentialActivity (client)' was disposed without first being removed with the input manager!
+01-01 12:30:53.075   525  1862 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{1c3d579 u0 com.android.settings/.password.ConfirmDeviceCredentialActivity t15 f}}
+01-01 12:30:55.409   525   538 W ProcessStats: Tracking association SourceState{accc845 com.google.android.gms.persistent/10132 BFgs #14107} whose proc state 4 is better than process ProcessState{60f3e8a com.google.android.gms/10132 pkg=com.google.android.gms} proc state 6 (1158 skipped)
+01-01 12:30:56.078   525  3235 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+01-01 12:30:56.091  6758  6758 W app_process: Unexpected CPU variant for x86: x86_64.
+01-01 12:30:56.091  6758  6758 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 12:30:56.092  6758  6758 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+01-01 12:30:56.092  6758  6758 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+01-01 12:30:56.100  6758  6758 W libc    : Access denied finding property "ro.product.name_for_attestation"
+01-01 12:30:56.100  6758  6758 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+01-01 12:30:56.100  6758  6758 W libc    : Access denied finding property "ro.product.model_for_attestation"
+01-01 12:30:56.103  6758  6758 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+01-01 12:30:56.096  6758  6758 W main    : type=1400 audit(0.0:153): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 12:30:56.096  6758  6758 W main    : type=1400 audit(0.0:154): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 12:30:56.108   525   538 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:30:56.096  6758  6758 W main    : type=1400 audit(0.0:155): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 12:30:56.113   525  1885 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:30:56.116   829   829 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 12:30:56.119   829   829 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 12:30:57.145  6758  6758 W AccessibilityNodeInfoDumper: Fetch time: 28ms
+01-01 12:30:57.146   525  1879 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:30:57.168   829   829 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 12:30:57.174  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.175  1664  2136 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:30:57.192   525   538 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+01-01 12:30:57.200  3651  3790 W A       : UiCallbackStub-onGenericEvent[ServiceEvent = 60] task was not run. Callback from Service received after client was disposed.
+01-01 12:30:57.203  3651  3790 W SearchServiceCore: Abort, client detached.
+01-01 12:30:57.203  3651  3790 W SearchServiceCore: Abort, client detached.
+01-01 12:30:57.203  3651  3790 W SearchServiceCore: Abort, client detached.
+01-01 12:30:57.203  3651  3790 W SearchServiceCore: Abort, client detached.
+01-01 12:30:57.204  3651  3790 W SearchServiceCore: Abort, client detached.
+01-01 12:30:57.204  3651  3790 W SearchServiceCore: Abort, client detached.
+01-01 12:30:57.204  3651  3790 W SearchServiceCore: Abort, client detached.
+01-01 12:30:57.499   829   829 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@0@com.android.systemui>
+01-01 12:30:58.044  6779  6779 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+01-01 12:30:58.044  6779  6779 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+01-01 12:30:58.358  6781  6781 W app_process: Unexpected CPU variant for x86: x86_64.
+01-01 12:30:58.358  6781  6781 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 12:30:58.367  6781  6781 W libc    : Access denied finding property "ro.product.name_for_attestation"
+01-01 12:30:58.367  6781  6781 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+01-01 12:30:58.367  6781  6781 W libc    : Access denied finding property "ro.product.model_for_attestation"
+01-01 12:30:58.364  6781  6781 W main    : type=1400 audit(0.0:156): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 12:30:58.364  6781  6781 W main    : type=1400 audit(0.0:157): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 12:30:58.364  6781  6781 W main    : type=1400 audit(0.0:158): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 12:30:58.397   525  1879 W SyntheticPasswordManager: Device does not support weaver
+01-01 12:30:58.399   157   157 E keystore2: system/security/keystore2/src/error.rs:180 - system/security/keystore2/src/security_level.rs:681: Trying to call importKey
+01-01 12:30:58.399   157   157 E keystore2: 
+01-01 12:30:58.399   157   157 E keystore2: Caused by:
+01-01 12:30:58.399   157   157 E keystore2:     Error::Km(r#ROLLBACK_RESISTANCE_UNAVAILABLE)
+01-01 12:30:58.399   525  1879 W SyntheticPasswordCrypto: Rollback-resistant keys unavailable.  Falling back to non-rollback-resistant key
+01-01 12:30:58.404   157  6751 E keystore2: system/security/keystore2/src/gc.rs:139 - Error trying to delete blob entry. system/security/keystore2/src/gc.rs:128: Trying to unwrap to-be-deleted blob.
+01-01 12:30:58.404   157  6751 E keystore2: 
+01-01 12:30:58.404   157  6751 E keystore2: Caused by:
+01-01 12:30:58.404   157  6751 E keystore2:     0: system/security/keystore2/src/super_key.rs:460: Required super decryption key is not in memory.
+01-01 12:30:58.404   157  6751 E keystore2:     1: Error::Rc(r#LOCKED)
+01-01 12:30:58.442  5669  5669 W TrustAgent: Ignoring trustlet Bluetooth's attempt to change its trust state to the current state which is false. [CONTEXT service_id=84 ]
+01-01 12:30:58.442  5669  5669 W TrustAgent: Ignoring trustlet Place's attempt to change its trust state to the current state which is false. [CONTEXT service_id=84 ]

@@ -1,0 +1,25 @@
+
+com.workpaylog.app.FullFlowTest:.
+
+Time: 55.592
+
+OK (1 test)
+
+
+
+com.workpaylog.app.UpgradeTest:.
+
+Time: 5.15
+
+OK (1 test)
+
+
+
+com.workpaylog.app.LockTest:.
+
+Time: 9.701
+
+OK (1 test)
+
+
+LOCK: ok
