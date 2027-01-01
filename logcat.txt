@@ -1,0 +1,154 @@
+--------- beginning of main
+01-01 12:31:49.044  5272  5272 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+01-01 12:31:49.046  5272  5272 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+--------- beginning of system
+01-01 12:31:49.048   577  1112 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:31:49.049   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.050   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.050   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.050   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.050   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.050   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.051   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.051   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.051   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.051   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.051   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.051   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.052   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.052   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.052   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.053   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.053   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.053   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.054   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.055   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.055   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.055   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.056   577  1498 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:31:49.056   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.056   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.056   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.056   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.056   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.057   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.057   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.057   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.057   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.058   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.058   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.058   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.058   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.058   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.058   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.058   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.059   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.059   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.061  1019  1019 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 12:31:49.061  1019  1019 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVvmCarrierService.getMsisdn:420 Retrieved phone number in an unexpected format: +15551234567 [CONTEXT disable_client_error_logging=true ]
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: zxo: MEDIUM
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: 	at a.cN(PG:15)
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: 	at pxq.apply(PG:489)
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: 	at zcp.apply(PG:13)
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: 	at aaka.d(PG:3)
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: 	at aakb.run(PG:38)
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: 	at umz.run(PG:7)
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: 	at aadu.run(PG:44)
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: 	at tdt.run(PG:78)
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: 	at cp.run(PG:143)
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: 	at java.lang.Thread.run(Thread.java:1119)
+01-01 12:31:49.143  3222  3316 E DialerRestVvmCarrierService: 	at uoe.run(PG:61)
+01-01 12:31:49.146  3222  3293 W DialerGbaCredentialProvider: com.android.dialer.voicemail.service.impl.vvmclients.rest.GbaCredentialProvider$1.onAuthenticationFailure:93 GBA failed with reason: 1 [CONTEXT disable_client_error_logging=true ]
+01-01 12:31:49.147  3222  3293 W DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWorkOnCarrierService:444 Could not complete vvm work with action: SYNC. Error: [GeneralFailureReason: UNSPECIFIED, RestFailureReason: GBA_AUTHENTICATION_FAILURE_FEATURE_NOT_SUPPORTED, OmtpFailureReason: OMTP_UNSPECIFIED] for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} [CONTEXT disable_client_error_logging=true enable_persistent_logger=true ]
+01-01 12:31:50.066  5272  5272 W AccessibilityNodeInfoDumper: Fetch time: 7ms
+01-01 12:31:50.067   577  1498 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:31:50.068   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.068   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.068   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.068   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.068   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.068   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.068   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.068  5272  5281 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+01-01 12:31:50.069  5272  5282 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+01-01 12:31:50.069  5272  5285 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+01-01 12:31:50.070   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.070   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.070   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.070   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.070   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.070   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.070   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.070   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.070   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.070   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.070   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.071   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.071   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.071   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.071   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.071   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.071   577   577 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:50.074  1019  1019 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 12:31:50.096  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.096  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.097  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.097  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.097  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.099  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.099  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.099  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.099  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.099  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.099  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.099  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.100  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.100  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.100  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.100  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.100  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.100  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.100  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.100  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.100  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.100  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.100  1635  2084 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+01-01 12:31:50.965  5291  5291 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+01-01 12:31:50.965  5291  5291 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+01-01 12:31:50.965  5291  5291 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+01-01 12:31:50.967   520   530 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+01-01 12:31:50.967   520   530 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: No service published for: persistent_data_block
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: persistent_data_block
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$82.createService(SystemServiceRegistry.java:1110)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$82.createService(SystemServiceRegistry.java:1107)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$StaticServiceFetcher.getService(SystemServiceRegistry.java:2405)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1918)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2315)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at android.content.Context.getSystemService(Context.java:4630)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsStorage.isFactoryResetProtectionActive(LockSettingsStorage.java:629)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsService.enforceFrpNotActive(LockSettingsService.java:1278)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsService.setLockCredential(LockSettingsService.java:1853)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at com.android.internal.widget.LockPatternUtils.setLockCredential(LockPatternUtils.java:854)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsShellCommand.runClear(LockSettingsShellCommand.java:306)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsShellCommand.onCommand(LockSettingsShellCommand.java:131)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at android.os.ShellCommand.exec(ShellCommand.java:38)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsService.onShellCommand(LockSettingsService.java:2719)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at android.os.Binder.shellCommand(Binder.java:1151)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at android.os.Binder.onTransact(Binder.java:953)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at com.android.internal.widget.ILockSettings$Stub.onTransact(ILockSettings.java:1159)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at android.os.Binder.execTransactInternal(Binder.java:1426)
+01-01 12:31:51.668   577  1112 E SystemServiceRegistry: 	at android.os.Binder.execTransact(Binder.java:1365)
+01-01 12:31:51.669   577  1112 E SystemServiceRegistry: Manager wrapper not available: persistent_data_block
+01-01 12:31:51.669   577  1112 E LockSettingsStorage: Failed to get PersistentDataBlockManager
+01-01 12:31:51.682   577  1112 W SyntheticPasswordManager: Device does not support weaver
+01-01 12:31:51.685   233   420 E keystore2: system/security/keystore2/src/error.rs:183 - system/security/keystore2/src/security_level.rs:739: Trying to call importKey
+01-01 12:31:51.685   233   420 E keystore2: 
+01-01 12:31:51.685   233   420 E keystore2: Caused by:
+01-01 12:31:51.685   233   420 E keystore2:     Error::Km(r#ROLLBACK_RESISTANCE_UNAVAILABLE)
+01-01 12:31:51.685   577  1112 W SyntheticPasswordCrypto: Rollback-resistant keys unavailable.  Falling back to non-rollback-resistant key
+01-01 12:31:51.733  1381  1381 W TrustAgent: Ignoring trustlet Bluetooth's attempt to change its trust state to the current state which is false. [CONTEXT service_id=84 ]
+01-01 12:31:51.733  1381  1381 W TrustAgent: Ignoring trustlet Place's attempt to change its trust state to the current state which is false. [CONTEXT service_id=84 ]
