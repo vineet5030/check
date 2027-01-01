@@ -1,0 +1,135 @@
+--------- beginning of main
+01-01 12:31:54.612  1071  1120 W Parcel  : Expecting binder but got null!
+01-01 12:31:54.623   743   799 W Parcel  : Expecting binder but got null!
+01-01 12:31:54.701   743   743 W OnBackInvokedCallback: OnBackInvokedCallback is not enabled for the application.
+01-01 12:31:54.701   743   743 W OnBackInvokedCallback: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 12:31:54.701   743   743 W OnBackInvokedCallback: OnBackInvokedCallback is not enabled for the application.
+01-01 12:31:54.701   743   743 W OnBackInvokedCallback: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 12:31:54.778   743   743 W AuthController: Task stack changed, current client: com.android.settings
+01-01 12:31:54.936  1492  1492 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+01-01 12:31:54.957  1492  1492 W Keyboard: Keyboard.getKeyboardViewHelper():619 null helper is returned: keyboardDef=iia{className=.latin.keyboard.LatinNumberKeyboard, id=#0x7f0b063f, initialStates=0, keyboardViewDefs=[iit{direction=LOCALE, id=#0x7f0b0132, isScalable=false, layoutId=#0x7f0e0403, type=HEADER, touchable=true}, iit{direction=null, id=#0x7f0b0132, isScalable=true, layoutId=#0x7f0e0450, type=BODY, touchable=true}], keyTextSizeRatio=1.0, persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e04dd, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[hzo@ce3bc24, hzo@822438d, null], 
+01-01 12:31:54.958  1492  1492 W Keyboard: Keyboard.getKeyboardViewHelper():619 null helper is returned: keyboardDef=iia{className=.latin.keyboard.LatinNumberKeyboard, id=#0x7f0b063f, initialStates=0, keyboardViewDefs=[iit{direction=LOCALE, id=#0x7f0b0132, isScalable=false, layoutId=#0x7f0e0403, type=HEADER, touchable=true}, iit{direction=null, id=#0x7f0b0132, isScalable=true, layoutId=#0x7f0e0450, type=BODY, touchable=true}], keyTextSizeRatio=1.0, persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e04dd, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[hzo@ce3bc24, hzo@822438d, null], 
+01-01 12:31:55.069   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f265b70
+01-01 12:31:57.632  1745  2426 W A       : Batch timed out; batchId=1 taskId=-1000005
+--------- beginning of system
+01-01 12:31:57.638   456  2247 W JobScheduler: Job didn't exist in JobStore: cb4980f #u0a119/-1000005 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+01-01 12:31:57.662  1745  2561 W SearchServiceCore: Abort, client detached.
+01-01 12:31:57.662  1745  2561 W SearchServiceCore: Abort, client detached.
+01-01 12:31:57.669  1745  7025 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1798806676377
+01-01 12:31:57.670  1745  2516 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1798806676378
+01-01 12:31:57.727  1745  7030 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1798806676381_a64a3f98d26fa7e7180cd6d29bf44fced216fc32
+01-01 12:31:57.786  1745  7031 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1798806676380_1d48ae4b292cd15bc945ae5ddedb9565d268f7e2
+01-01 12:31:57.877  1745  2516 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1798806676382_5e9da2701f510020f2592c1e5b468922569445d7
+01-01 12:31:57.917  1745  2516 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1798806676379
+01-01 12:31:57.925  1745  7030 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1798806676383_b56351a773b9354cf1ebcacf86f309b6489173ac
+01-01 12:31:57.972  1745  2683 E SingleDataFileGroupPop: Failed to add file group 
+01-01 12:31:57.972  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.972  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.972  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.972  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.972  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.973  1745  2683 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@b1f1aa1} with executor MoreExecutors.directExecutor()
+01-01 12:31:57.973  1745  2683 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.common.util.concurrent.cb.run(PG:7)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.common.util.concurrent.d.i(PG:1)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.common.util.concurrent.d.iq(PG:5)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.common.util.concurrent.ci.t(PG:1)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.android.libraries.mdi.download.gf.apply(Unknown Source:4)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.apps.tiktok.tracing.eo.apply(PG:2)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.common.util.concurrent.h.e(PG:2)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.common.util.concurrent.j.run(PG:9)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.common.util.concurrent.do.run(PG:4)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.android.libraries.i.ae.run(PG:1)
+01-01 12:31:57.973  1745  2683 E d       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+01-01 12:31:57.973  1745  2683 E d       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.android.libraries.i.i.run(PG:2)
+01-01 12:31:57.973  1745  2683 E d       : 	at com.google.android.libraries.i.p.run(PG:4)
+01-01 12:31:57.973  1745  2683 E d       : 	at java.lang.Thread.run(Thread.java:1012)
+01-01 12:31:57.973  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.973  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.973  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.975  1745  2683 W A       : Locale en-US is not compatible, please check manifest exists
+01-01 12:31:57.980  1745  2683 E SingleDataFileGroupPop: Failed to add file group 
+01-01 12:31:57.980  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.980  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.980  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.980  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.980  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.980  1745  2683 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@f71bfdd} with executor MoreExecutors.directExecutor()
+01-01 12:31:57.980  1745  2683 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.common.util.concurrent.cb.run(PG:7)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.common.util.concurrent.d.i(PG:1)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.common.util.concurrent.d.iq(PG:5)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.common.util.concurrent.ci.t(PG:1)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.android.libraries.mdi.download.gf.apply(Unknown Source:4)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.apps.tiktok.tracing.eo.apply(PG:2)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.common.util.concurrent.h.e(PG:2)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.common.util.concurrent.j.run(PG:9)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.common.util.concurrent.do.run(PG:4)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.android.libraries.i.ae.run(PG:1)
+01-01 12:31:57.980  1745  2683 E d       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+01-01 12:31:57.980  1745  2683 E d       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.android.libraries.i.i.run(PG:2)
+01-01 12:31:57.980  1745  2683 E d       : 	at com.google.android.libraries.i.p.run(PG:4)
+01-01 12:31:57.980  1745  2683 E d       : 	at java.lang.Thread.run(Thread.java:1012)
+01-01 12:31:57.980  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.980  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.980  1745  2683 E PhFileGroupPop: Failed to add file group 
+01-01 12:31:57.981  1745  2683 W A       : Locale en-US is not compatible, please check manifest exists
+01-01 12:31:59.375  1492  1492 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+01-01 12:31:59.611   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f264610
+01-01 12:31:59.708  3005  3296 W BugleDataModel: SelfParticipantsData: Failed to update self participants' subscription info. updateCount: 0
+01-01 12:31:59.714  3005  3296 W BugleDataModel: SelfParticipantsData: Failed to update self participants' subscription info. updateCount: 0
+01-01 12:32:01.476   456   491 W InputManager-JNI: Input channel object '1faeba6 com.android.settings/com.android.settings.password.ConfirmDeviceCredentialActivity (client)' was disposed without first being removed with the input manager!
+01-01 12:32:01.478   456  2267 W WindowManager: Failed looking up window session=Session{e5db1c1 1071:1000} callers=com.android.server.wm.WindowManagerService.windowForClientLocked:6050 com.android.server.wm.Session.setOnBackInvokedCallbackInfo:943 android.view.IWindowSession$Stub.onTransact:1180 
+01-01 12:32:01.478   456  2267 E WindowManager: setOnBackInvokedCallback(): No window state for package:com.android.settings
+01-01 12:32:01.485   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f265c30
+01-01 12:32:01.485   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f2628d0
+01-01 12:32:01.486   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f265c30
+01-01 12:32:01.486   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f263050
+01-01 12:32:01.486   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f265db0
+01-01 12:32:01.486   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f265c30
+01-01 12:32:01.521   456   491 W InputManager-JNI: Input channel object 'e216d83 BiometricPrompt (client)' was disposed without first being removed with the input manager!
+01-01 12:32:01.534   456  4628 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-01 12:32:01.546   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f266530
+01-01 12:32:01.546   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f264850
+01-01 12:32:01.546   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f2664d0
+01-01 12:32:01.577   456  2267 W JobScheduler: Job didn't exist in JobStore: 32f00be #u0a138/1034 com.google.android.apps.photos/com.google.android.libraries.social.mediamonitor.MediaMonitorJobSchedulerService
+01-01 12:32:01.637   456  2267 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+01-01 12:32:01.668   456  2267 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+01-01 12:32:01.761   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f263b90
+01-01 12:32:01.768   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f265510
+01-01 12:32:01.792   456  2267 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+01-01 12:32:01.792   456  2267 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+01-01 12:32:01.800   456  2267 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+01-01 12:32:01.800   456  2267 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+01-01 12:32:02.170   456  2267 W JobScheduler: Job didn't exist in JobStore: 4612467 #u0a121/7 com.google.android.contacts/com.google.android.apps.contacts.shortcut.ShortcutJobService
+01-01 12:32:04.604  7639  7639 W app_process: Unexpected CPU variant for x86: x86_64.
+01-01 12:32:04.604  7639  7639 W app_process: Known variants: atom, sandybridge, silvermont, kabylake, default
+01-01 12:32:04.606  7639  7639 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2649186567])
+01-01 12:32:05.651  7639  7639 W AccessibilityNodeInfoDumper: Fetch time: 14ms
+01-01 12:32:05.692   360   378 W TransactionTracing: Could not find layer handle 0x7f3f5f265330
+01-01 12:32:06.518  7661  7661 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+01-01 12:32:06.855  7664  7664 W app_process: Unexpected CPU variant for x86: x86_64.
+01-01 12:32:06.855  7664  7664 W app_process: Known variants: atom, sandybridge, silvermont, kabylake, default
+01-01 12:32:06.868   456  2259 E LockSettingsService: Caller pid 7664 Caller uid 2000
+01-01 12:32:06.884   456  2259 W ActivityManager: UserLifecycleEvent 5 received without an active userJourneySession.
+01-01 12:32:07.045   149   149 E keystore2: keystore2::error: In generate_key.
+01-01 12:32:07.045   149   149 E keystore2: 
+01-01 12:32:07.045   149   149 E keystore2: Caused by:
+01-01 12:32:07.045   149   149 E keystore2:     0: While generating Key without explicit attestation key.
+01-01 12:32:07.045   149   149 E keystore2:     1: Error::Km(ErrorCode(-67))
+01-01 12:32:07.045   141   144 E vold    : keystore2 Keystore generateKey returned service specific error: -67
+01-01 12:32:07.045   141   144 W vold    : Failed to generate rollback-resistant key.  This is expected if keystore doesn't support rollback resistance.  Falling back to non-rollback-resistant key.
+01-01 12:32:07.097  6346  6346 W TrustAgent: Ignoring trustlet Bluetooth's attempt to change its trust state to the current state which is false. [CONTEXT service_id=84 ]
+01-01 12:32:07.097  6346  6346 W TrustAgent: Ignoring trustlet Place's attempt to change its trust state to the current state which is false. [CONTEXT service_id=84 ]
