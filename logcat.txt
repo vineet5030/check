@@ -1,0 +1,160 @@
+--------- beginning of system
+01-01 12:31:39.199   558  1984 W PackageConfigPersister: App-specific configuration not found for packageName: com.android.systemui and userId: 0
+--------- beginning of main
+01-01 12:31:39.256   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:39.361  1329  1329 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={language=en-US, show_suggestions=true, device=phone, expressions=normal}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_navredesign, global_locale=en_US, global_density_dpi=440, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f1708bf], initialStates=0, keyboardViewDefs=[kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e05a0, type=HEADER, touchable=true, defaultShow=false}, kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e05f9, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[kib@41aab42, kib@6953753, null, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw393dp w393dp h829dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2280) mMaxBounds=Rect(0, 0 - 1080, 2280) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.52 fontWeightAdjustment=0}
+01-01 12:31:39.361  1329  1329 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={language=en-US, show_suggestions=true, device=phone, expressions=normal}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_navredesign, global_locale=en_US, global_density_dpi=440, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f1708bf], initialStates=0, keyboardViewDefs=[kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e05a0, type=HEADER, touchable=true, defaultShow=false}, kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e05f9, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=WIDGET, helpersCreated=[kib@41aab42, kib@6953753, null, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw393dp w393dp h829dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2280) mMaxBounds=Rect(0, 0 - 1080, 2280) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.52 fontWeightAdjustment=0}
+01-01 12:31:39.397  1329  1329 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():159 keyboard accessory_candidates_consumer is not activated before!
+01-01 12:31:39.455   908   946 W Looper  : Slow delivery took 36ms wmshell.main h=android.os.Handler c=com.android.wm.shell.common.DisplayInsetsController$PerDisplay$DisplayWindowInsetsControllerImpl$$ExternalSyntheticLambda3@eafc5aa m=0
+01-01 12:31:39.455   908   946 W Looper  : Drained
+01-01 12:31:40.023   558  2939 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+--------- beginning of kernel
+01-01 12:31:40.634     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+01-01 12:31:40.593   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:40.593   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:40.593   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:40.593   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:40.594   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:42.569   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:42.569   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:42.569   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:42.745   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:42.745   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:42.745   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:42.745   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:42.745   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:42.905  1329  1329 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():152 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+01-01 12:31:42.909   908   908 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=ImeCallback=ImeOnBackInvokedCallback@79887170 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@f645d4d
+01-01 12:31:43.113   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:43.113   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:43.117   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:43.390   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:43.394   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:43.394   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:43.394   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:43.394   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:43.394   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:43.412   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:44.603   558   590 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:44.931  1082  1082 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+01-01 12:31:44.962   558  1823 W UserManagerService: Requested status bar icon for non-badged user 0
+01-01 12:31:44.986  1082  1082 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@450ba8a
+01-01 12:31:44.989   558  1447 W UserManagerService: Requested status bar icon for non-badged user 0
+01-01 12:31:44.992   558  1984 W InputManager-JNI: Input channel object '8a834ed com.android.settings/com.android.settings.password.ConfirmDeviceCredentialActivity (client)' was disposed without first being removed with the input manager!
+01-01 12:31:45.017   558  1957 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{54d5eb1 u0 com.android.settings/.password.ConfirmDeviceCredentialActivity t15 f}}
+01-01 12:31:45.030   908   908 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=com.android.systemui.biometrics.ui.binder.CredentialPasswordViewBinder$bind$onBackInvokedCallback$1@e772da1
+01-01 12:31:45.036   558  1984 W InputManager-JNI: Input channel object '4aedb6e BiometricPrompt (client)' was disposed without first being removed with the input manager!
+01-01 12:31:45.041   558   585 W WindowManager: container Window{4aedb6e u0 BiometricPrompt}does not have a surface
+01-01 12:31:45.153   558  1984 W PackageConfigPersister: App-specific configuration not found for packageName: com.workpaylog.app and userId: 0
+01-01 12:31:47.927  1231  2401 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+01-01 12:31:47.928   558   829 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:47.928   558   829 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:47.928   558   829 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:47.929   558   829 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:47.929   558   829 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.020   558  2939 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+01-01 12:31:48.066  4940  4940 W app_process: Unexpected CPU variant for x86: x86_64.
+01-01 12:31:48.066  4940  4940 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+01-01 12:31:48.067  4940  4940 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]} | PCL[])
+01-01 12:31:48.068  4940  4940 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*2496447986]#PCL[/system/framework/android.test.base.jar*724373495]} | PCL[/system/framework/android.test.runner.jar*2496447986])
+01-01 12:31:48.084  4940  4940 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+01-01 12:31:48.087   558  1957 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:31:48.088   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.088   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.088   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.088   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.089   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.100   558  1823 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:31:48.101   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.101   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.101   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.101   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.101   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.101   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.101   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.101   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.101   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.102   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.102   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.102   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.102   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.102   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:48.121   908   908 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 12:31:48.122   908   908 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 12:31:49.151  4940  4940 W AccessibilityNodeInfoDumper: Fetch time: 32ms
+01-01 12:31:49.153   558  1984 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:31:49.153   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.153   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.153   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.153   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.153   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.153   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.153   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.153   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.153   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.153   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.156   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.156   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.156   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.156   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.159   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.159   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:31:49.164   908   908 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 12:31:50.054  4958  4958 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+01-01 12:31:50.054  4958  4958 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: No service published for: persistent_data_block
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: persistent_data_block
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$81.createService(SystemServiceRegistry.java:1071)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$81.createService(SystemServiceRegistry.java:1068)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$StaticServiceFetcher.getService(SystemServiceRegistry.java:2293)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at android.content.Context.getSystemService(Context.java:4503)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsStorage.isFactoryResetProtectionActive(LockSettingsStorage.java:629)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsService.enforceFrpNotActive(LockSettingsService.java:1257)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsService.setLockCredential(LockSettingsService.java:1835)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at com.android.internal.widget.LockPatternUtils.setLockCredential(LockPatternUtils.java:798)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsShellCommand.runClear(LockSettingsShellCommand.java:306)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsShellCommand.onCommand(LockSettingsShellCommand.java:131)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at android.os.ShellCommand.exec(ShellCommand.java:38)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsService.onShellCommand(LockSettingsService.java:2693)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at android.os.Binder.shellCommand(Binder.java:1230)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at android.os.Binder.onTransact(Binder.java:1043)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at com.android.internal.widget.ILockSettings$Stub.onTransact(ILockSettings.java:1137)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at android.os.Binder.execTransactInternal(Binder.java:1505)
+01-01 12:31:50.407   558  1447 E SystemServiceRegistry: 	at android.os.Binder.execTransact(Binder.java:1444)
+01-01 12:31:50.408   558  1447 E SystemServiceRegistry: Manager wrapper not available: persistent_data_block
+01-01 12:31:50.408   558  1447 E LockSettingsStorage: Failed to get PersistentDataBlockManager
+01-01 12:31:50.415   558   999 W UserManagerService: Requested status bar icon for non-badged user 0
+01-01 12:31:50.422   558  1447 W SyntheticPasswordManager: Device does not support weaver
+01-01 12:31:50.424   168   168 E keystore2: system/security/keystore2/src/error.rs:171 - system/security/keystore2/src/security_level.rs:684: Trying to call importKey
+01-01 12:31:50.424   168   168 E keystore2: 
+01-01 12:31:50.424   168   168 E keystore2: Caused by:
+01-01 12:31:50.424   168   168 E keystore2:     Error::Km(r#ROLLBACK_RESISTANCE_UNAVAILABLE)
+01-01 12:31:50.425   558  1447 W SyntheticPasswordCrypto: Rollback-resistant keys unavailable.  Falling back to non-rollback-resistant key
+01-01 12:31:50.462  1231  1231 W TrustAgent: Ignoring trustlet Bluetooth's attempt to change its trust state to the current state which is false. [CONTEXT service_id=84 ]
+01-01 12:31:50.463  1231  1231 W TrustAgent: Ignoring trustlet Place's attempt to change its trust state to the current state which is false. [CONTEXT service_id=84 ]
+01-01 12:31:50.469   558  1447 W UserManagerService: Requested status bar icon for non-badged user 0
