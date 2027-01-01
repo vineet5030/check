@@ -24,7 +24,6 @@ import androidx.test.uiautomator.Until
 import com.workpaylog.app.data.Settings.Companion.DEFAULT_FOLDER
 import com.workpaylog.app.domain.Dates
 import com.workpaylog.app.domain.MonthlyNote
-import java.io.File
 import java.time.LocalDate
 import java.time.YearMonth
 import java.util.regex.Pattern
@@ -49,7 +48,7 @@ class FullFlowTest {
     private fun shot(name: String) {
         rule.waitForIdle()
         Thread.sleep(700)
-        device.takeScreenshot(File(context.getExternalFilesDir("shots"), "$name.png"))
+        device.executeShellCommand("screencap -p /data/local/tmp/shots/$name.png")
     }
     private fun folder(name: String): DocumentFile? {
         val location = context.contentResolver.persistedUriPermissions.single().uri
@@ -84,7 +83,7 @@ class FullFlowTest {
         // 2. Notes folder through Android's own picker
         rule.onNodeWithText("Choose location").performScrollTo().performClick()
         val use = device.wait(Until.findObject(By.text(Pattern.compile("use this folder", Pattern.CASE_INSENSITIVE))), 20_000)
-        device.takeScreenshot(File(context.getExternalFilesDir("shots"), "3-picker.png"))
+        device.executeShellCommand("screencap -p /data/local/tmp/shots/3-picker.png")
         use.click()
         device.wait(Until.findObject(By.text(Pattern.compile("allow", Pattern.CASE_INSENSITIVE))), 10_000).click()
         waitFor("Open note")
