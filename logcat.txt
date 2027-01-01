@@ -1,0 +1,264 @@
+--------- beginning of main
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: No service published for: wifip2p
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: wifip2p
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:75)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$47.createService(SystemServiceRegistry.java:547)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$47.createService(SystemServiceRegistry.java:545)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$StaticServiceFetcher.getService(SystemServiceRegistry.java:953)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:880)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:1651)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at android.view.ContextThemeWrapper.getSystemService(ContextThemeWrapper.java:171)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at android.app.Activity.getSystemService(Activity.java:5893)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at com.android.settings.wfd.WifiDisplaySettings.isAvailable(WifiDisplaySettings.java:216)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at com.android.settings.SettingsActivity.doUpdateTilesList(SettingsActivity.java:849)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at com.android.settings.SettingsActivity.-wrap0(Unknown Source:0)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at com.android.settings.SettingsActivity$6.run(SettingsActivity.java:779)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at android.os.AsyncTask$SerialExecutor$1.run(AsyncTask.java:245)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+01-01 12:37:22.324  5213  5236 E SystemServiceRegistry: 	at java.lang.Thread.run(Thread.java:764)
+--------- beginning of system
+01-01 12:37:22.342  1627  1669 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+01-01 12:37:22.342  1627  1669 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-01 12:37:22.342  5213  5236 W TileUtils: Found com.android.settings.backup.BackupSettingsActivity for intent Intent { act=com.android.settings.action.SETTINGS pkg=com.android.settings } missing metadata com.android.settings.category
+01-01 12:37:22.343  1627  1668 E memtrack: Couldn't load memtrack module
+01-01 12:37:22.343  1627  1668 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:37:22.509  1790  1790 W InputConnectionWrapper: Fixing selection indices to 0, 0
+01-01 12:37:23.352  1627  1668 E memtrack: Couldn't load memtrack module
+01-01 12:37:23.352  1627  1668 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:37:26.349  5436  5436 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:37:26.563  5446  5446 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:37:26.576  1388  1388 E GoldfishGatekeeper: called verify with gate keeper 0x726fc222d118 device 0x726fc1f28108
+01-01 12:37:26.577  1627  4217 W ActivityManager: Expected user 0 in state RUNNING_LOCKED but was in state RUNNING_UNLOCKED
+01-01 12:37:30.522  1627  1668 E memtrack: Couldn't load memtrack module
+01-01 12:37:30.522  1627  1668 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:37:31.725  5457  5457 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:37:32.923  5457  5457 W AccessibilityNodeInfoDumper: Fetch time: 106ms
+01-01 12:37:32.923  1627  2577 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@d1184a2
+01-01 12:37:32.956  1627  1668 E memtrack: Couldn't load memtrack module
+01-01 12:37:32.956  1627  1668 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:37:32.975  1627  4328 W ActivityManager: Force removing ActivityRecord{3e3b636 u0 com.workpaylog.app/.MainActivity t12}: app died, no saved state
+01-01 12:37:33.039  1627  1676 W ActivityManager: setHasOverlayUi called on unknown pid: 5304
+01-01 12:37:33.093  2595  2595 W SessionLifecycleManager: Handover failed. Creating new session controller.
+01-01 12:37:33.100  2595  2728 W LocationOracle: No location history returned by ContextManager
+01-01 12:37:33.145  5478  5478 W zygote64: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:37:33.178  2595  2735 E ActivityThread: Failed to find provider info for com.google.android.apps.gsa.testing.ui.audio.recorded
+01-01 12:37:33.208  2595  2704 W ErrorReporter: reportError [type: 211, code: 524300]: Error reading from input stream
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: onFatalError, processing error from engine(4)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: com.google.android.apps.gsa.shared.speech.b.g: Error reading from input stream
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at com.google.android.apps.gsa.staticplugins.recognizer.j.a.a(SourceFile:28)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at com.google.android.apps.gsa.staticplugins.recognizer.j.b.run(SourceFile:15)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:457)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.ax.run(SourceFile:14)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.bl.run(SourceFile:4)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.bl.run(SourceFile:4)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at java.lang.Thread.run(Thread.java:764)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.ai.run(SourceFile:6)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: Caused by: com.google.android.apps.gsa.shared.exception.GsaIOException: Error code: 393238 | Buffer overflow, no available space.
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.Tee.f(SourceFile:103)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.au.read(SourceFile:2)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at java.io.InputStream.read(InputStream.java:101)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.ao.run(SourceFile:18)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.an.run(SourceFile:2)
+01-01 12:37:33.213  2595  2704 W ErrorProcessor: 	... 9 more
+01-01 12:37:33.219  2595  5182 E ContentStoreEUAS: Failed to commit the deferred actions
+01-01 12:37:33.372  2595  2829 E PlaceStateUpdater: Received no places
+01-01 12:37:33.412  2595  2595 W SearchService: Abort, client detached.
+01-01 12:37:33.412  2595  2595 W SearchService: Abort, client detached.
+01-01 12:37:33.441  1777  5499 E cklt    : *~*~*~ Channel {0} was not shutdown properly!!! ~*~*~*
+01-01 12:37:33.441  1777  5499 E cklt    :     Make sure to call shutdown()/shutdownNow() and wait until awaitTermination() returns true.
+01-01 12:37:33.441  1777  5499 E cklt    : java.lang.RuntimeException: ManagedChannel allocation site
+01-01 12:37:33.441  1777  5499 E cklt    : 	at ckls.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+01-01 12:37:33.441  1777  5499 E cklt    : 	at cklt.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+01-01 12:37:33.441  1777  5499 E cklt    : 	at ckfk.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):21)
+01-01 12:37:33.441  1777  5499 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):29)
+01-01 12:37:33.441  1777  5499 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):52)
+01-01 12:37:33.441  1777  5499 E cklt    : 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:33.441  1777  5499 E cklt    : 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+01-01 12:37:33.441  1777  5499 E cklt    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+01-01 12:37:33.441  1777  5499 E cklt    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+01-01 12:37:33.441  1777  5499 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+01-01 12:37:33.441  1777  5499 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+01-01 12:37:33.441  1777  5499 E cklt    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:33.441  1777  5499 E cklt    : 	at java.lang.Thread.run(Thread.java:764)
+01-01 12:37:33.448  2595  2704 E PlaceStateUpdater: Received no places
+01-01 12:37:33.468  1777  5502 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+01-01 12:37:33.468  1777  5502 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+01-01 12:37:33.468  1777  5502 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:33.503  1777  5502 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+01-01 12:37:33.503  1777  5502 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+01-01 12:37:33.503  1777  5502 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:33.511  1777  1777 E BeaconBle: Missing BluetoothAdapter [CONTEXT service_id=111 ]
+01-01 12:37:33.525  1399  2041 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+01-01 12:37:33.530  1777  1777 E BeaconBle: Scan couldn't start for Places [CONTEXT service_id=111 ]
+01-01 12:37:33.530  1777  1777 W Places  : BLE failure while scanning - code 5
+01-01 12:37:33.577  2595  2728 E PlaceStateUpdater: Received no places
+01-01 12:37:33.588  1777  5500 W LogUtils: [Places]: ?: Failed to download inference model weights SLS
+01-01 12:37:33.588  1777  5500 W LogUtils: ckdr: NOT_FOUND: Requested entity was not found.
+01-01 12:37:33.588  1777  5500 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+01-01 12:37:33.588  1777  5500 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+01-01 12:37:33.588  1777  5500 W LogUtils: 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:33.588  1777  5500 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+01-01 12:37:33.588  1777  5500 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+01-01 12:37:33.588  1777  5500 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+01-01 12:37:33.588  1777  5500 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+01-01 12:37:33.588  1777  5500 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+01-01 12:37:33.588  1777  5500 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:33.588  1777  5500 W LogUtils: 	at java.lang.Thread.run(Thread.java:764)
+01-01 12:37:33.588  1777  5500 W LogUtils: 
+01-01 12:37:33.588  1777  5500 W LogUtils: [CONTEXT service_id=253 ]
+01-01 12:37:33.589  1777  5500 W PlacesLogger: [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+01-01 12:37:33.618  1777  5500 W LogUtils: [Places]: ?: getPlaceInfos (SLS) failure
+01-01 12:37:33.618  1777  5500 W LogUtils: ckdr: NOT_FOUND: Requested entity was not found.
+01-01 12:37:33.618  1777  5500 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+01-01 12:37:33.618  1777  5500 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+01-01 12:37:33.618  1777  5500 W LogUtils: 	at bjxl.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:33.618  1777  5500 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+01-01 12:37:33.618  1777  5500 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+01-01 12:37:33.618  1777  5500 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+01-01 12:37:33.618  1777  5500 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+01-01 12:37:33.618  1777  5500 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+01-01 12:37:33.618  1777  5500 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:33.618  1777  5500 W LogUtils: 	at java.lang.Thread.run(Thread.java:764)
+01-01 12:37:33.618  1777  5500 W LogUtils: 
+01-01 12:37:33.618  1777  5500 W LogUtils: [CONTEXT service_id=253 ]
+01-01 12:37:34.512  5213  5236 W TileUtils: Found com.android.settings.backup.BackupSettingsActivity for intent Intent { act=com.android.settings.action.SETTINGS pkg=com.android.settings } missing metadata com.android.settings.category
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: No service published for: wifip2p
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: wifip2p
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:75)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$47.createService(SystemServiceRegistry.java:547)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$47.createService(SystemServiceRegistry.java:545)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$StaticServiceFetcher.getService(SystemServiceRegistry.java:953)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:880)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:1651)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at android.view.ContextThemeWrapper.getSystemService(ContextThemeWrapper.java:171)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at android.app.Activity.getSystemService(Activity.java:5893)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at com.android.settings.wfd.WifiDisplaySettings.isAvailable(WifiDisplaySettings.java:216)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at com.android.settings.SettingsActivity.doUpdateTilesList(SettingsActivity.java:849)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at com.android.settings.SettingsActivity.-wrap0(Unknown Source:0)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at com.android.settings.SettingsActivity$6.run(SettingsActivity.java:779)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at android.os.AsyncTask$SerialExecutor$1.run(AsyncTask.java:245)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+01-01 12:37:34.710  5213  5236 E SystemServiceRegistry: 	at java.lang.Thread.run(Thread.java:764)
+01-01 12:37:34.718  1627  1669 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+01-01 12:37:34.718  1627  1669 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-01 12:37:34.726  5213  5236 W TileUtils: Found com.android.settings.backup.BackupSettingsActivity for intent Intent { act=com.android.settings.action.SETTINGS pkg=com.android.settings } missing metadata com.android.settings.category
+01-01 12:37:37.647  1627  1668 E memtrack: Couldn't load memtrack module
+01-01 12:37:37.647  1627  1668 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:37:37.655  1627  1668 E memtrack: Couldn't load memtrack module
+01-01 12:37:37.655  1627  1668 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:37:38.705  1627  1668 E memtrack: Couldn't load memtrack module
+01-01 12:37:38.705  1627  1668 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:37:39.116  5531  5531 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:37:41.295  5542  5542 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:37:41.314  2546  2681 W OpenGLRenderer: Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+01-01 12:37:41.322  1627  1668 E memtrack: Couldn't load memtrack module
+01-01 12:37:41.322  1627  1668 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:37:41.369  2595  2595 W SessionLifecycleManager: Handover failed. Creating new session controller.
+01-01 12:37:41.391  2595  2703 W LocationOracle: No location history returned by ContextManager
+01-01 12:37:41.431  2595  5182 E ActivityThread: Failed to find provider info for com.google.android.apps.gsa.testing.ui.audio.recorded
+01-01 12:37:41.433  2595  2728 W ErrorReporter: reportError [type: 211, code: 524300]: Error reading from input stream
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: onFatalError, processing error from engine(4)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: com.google.android.apps.gsa.shared.speech.b.g: Error reading from input stream
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at com.google.android.apps.gsa.staticplugins.recognizer.j.a.a(SourceFile:28)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at com.google.android.apps.gsa.staticplugins.recognizer.j.b.run(SourceFile:15)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:457)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.ax.run(SourceFile:14)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.bl.run(SourceFile:4)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.bl.run(SourceFile:4)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at java.lang.Thread.run(Thread.java:764)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.ai.run(SourceFile:6)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: Caused by: com.google.android.apps.gsa.shared.exception.GsaIOException: Error code: 393238 | Buffer overflow, no available space.
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.Tee.f(SourceFile:103)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.au.read(SourceFile:2)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at java.io.InputStream.read(InputStream.java:101)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.ao.run(SourceFile:18)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.an.run(SourceFile:2)
+01-01 12:37:41.434  2595  2728 W ErrorProcessor: 	... 9 more
+01-01 12:37:41.673  1777  5499 E cklt    : *~*~*~ Channel {0} was not shutdown properly!!! ~*~*~*
+01-01 12:37:41.673  1777  5499 E cklt    :     Make sure to call shutdown()/shutdownNow() and wait until awaitTermination() returns true.
+01-01 12:37:41.673  1777  5499 E cklt    : java.lang.RuntimeException: ManagedChannel allocation site
+01-01 12:37:41.673  1777  5499 E cklt    : 	at ckls.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+01-01 12:37:41.673  1777  5499 E cklt    : 	at cklt.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+01-01 12:37:41.673  1777  5499 E cklt    : 	at ckfk.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):21)
+01-01 12:37:41.673  1777  5499 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):29)
+01-01 12:37:41.673  1777  5499 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):52)
+01-01 12:37:41.673  1777  5499 E cklt    : 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:41.673  1777  5499 E cklt    : 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+01-01 12:37:41.673  1777  5499 E cklt    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+01-01 12:37:41.673  1777  5499 E cklt    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+01-01 12:37:41.673  1777  5499 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+01-01 12:37:41.673  1777  5499 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+01-01 12:37:41.673  1777  5499 E cklt    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:41.673  1777  5499 E cklt    : 	at java.lang.Thread.run(Thread.java:764)
+01-01 12:37:41.682  1777  5516 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+01-01 12:37:41.682  1777  5516 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+01-01 12:37:41.682  1777  5516 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:41.704  2595  2829 E PlaceStateUpdater: Received no places
+01-01 12:37:41.704  1777  5516 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+01-01 12:37:41.704  1777  5516 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+01-01 12:37:41.704  1777  5516 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:41.735  2595  2703 E PlaceStateUpdater: Received no places
+01-01 12:37:41.788  1777  1777 E BeaconBle: Scan couldn't start for Places [CONTEXT service_id=111 ]
+01-01 12:37:41.788  1777  1777 W Places  : BLE failure while scanning - code 5
+01-01 12:37:41.808  1777  5556 W LogUtils: [Places]: ?: Failed to download inference model weights SLS
+01-01 12:37:41.808  1777  5556 W LogUtils: ckdr: NOT_FOUND: Requested entity was not found.
+01-01 12:37:41.808  1777  5556 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+01-01 12:37:41.808  1777  5556 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+01-01 12:37:41.808  1777  5556 W LogUtils: 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:41.808  1777  5556 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+01-01 12:37:41.808  1777  5556 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+01-01 12:37:41.808  1777  5556 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+01-01 12:37:41.808  1777  5556 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+01-01 12:37:41.808  1777  5556 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+01-01 12:37:41.808  1777  5556 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:41.808  1777  5556 W LogUtils: 	at java.lang.Thread.run(Thread.java:764)
+01-01 12:37:41.808  1777  5556 W LogUtils: 
+01-01 12:37:41.808  1777  5556 W LogUtils: [CONTEXT service_id=253 ]
+01-01 12:37:41.808  1777  5556 W PlacesLogger: [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+01-01 12:37:41.875  2595  2837 E PlaceStateUpdater: Received no places
+01-01 12:37:41.925  1777  5556 W LogUtils: [Places]: ?: Failed to download inference model weights SLS
+01-01 12:37:41.925  1777  5556 W LogUtils: ckdr: NOT_FOUND: Requested entity was not found.
+01-01 12:37:41.925  1777  5556 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+01-01 12:37:41.925  1777  5556 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+01-01 12:37:41.925  1777  5556 W LogUtils: 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:41.925  1777  5556 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+01-01 12:37:41.925  1777  5556 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+01-01 12:37:41.925  1777  5556 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+01-01 12:37:41.925  1777  5556 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+01-01 12:37:41.925  1777  5556 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+01-01 12:37:41.925  1777  5556 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:41.925  1777  5556 W LogUtils: 	at java.lang.Thread.run(Thread.java:764)
+01-01 12:37:41.925  1777  5556 W LogUtils: 
+01-01 12:37:41.925  1777  5556 W LogUtils: [CONTEXT service_id=253 ]
+01-01 12:37:41.925  1777  5556 W PlacesLogger: [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+01-01 12:37:41.942  1777  5556 W LogUtils: [Places]: ?: getPlaceInfos (SLS) failure
+01-01 12:37:41.942  1777  5556 W LogUtils: ckdr: NOT_FOUND: Requested entity was not found.
+01-01 12:37:41.942  1777  5556 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+01-01 12:37:41.942  1777  5556 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+01-01 12:37:41.942  1777  5556 W LogUtils: 	at bjxl.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:41.942  1777  5556 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+01-01 12:37:41.942  1777  5556 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+01-01 12:37:41.942  1777  5556 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+01-01 12:37:41.942  1777  5556 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+01-01 12:37:41.942  1777  5556 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+01-01 12:37:41.942  1777  5556 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:37:41.942  1777  5556 W LogUtils: 	at java.lang.Thread.run(Thread.java:764)
+01-01 12:37:41.942  1777  5556 W LogUtils: 
+01-01 12:37:41.942  1777  5556 W LogUtils: [CONTEXT service_id=253 ]
+01-01 12:37:44.492  5560  5560 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:37:45.521  5560  5560 W AccessibilityNodeInfoDumper: Fetch time: 3ms
+01-01 12:37:45.521  1627  5196 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@7360d9a
+01-01 12:37:45.575  1399  2042 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+01-01 12:37:46.106  5580  5580 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:37:46.117  1388  1388 E GoldfishGatekeeper: called verify with gate keeper 0x726fc222d118 device 0x726fc1f28108
+01-01 12:37:46.118  1627  2501 W ActivityManager: Expected user 0 in state RUNNING_LOCKED but was in state RUNNING_UNLOCKED
+01-01 12:37:46.161  5597  5597 W zygote64: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:37:46.176  1777  1777 W TrustAgent: TAG: TrustAgent. [AbstractTrustletService] Trustlet Place attempted to change trust state when canProvideTrust state is false (ignored). [CONTEXT service_id=84 ]
