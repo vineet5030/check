@@ -28,6 +28,7 @@ import java.time.LocalDate
 import java.time.YearMonth
 import java.util.regex.Pattern
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -50,6 +51,7 @@ class FullFlowTest {
         Thread.sleep(700)
         device.executeShellCommand("screencap -p /data/local/tmp/shots/$name.png")
     }
+    private fun button(words: String): Pattern = Pattern.compile(words, Pattern.CASE_INSENSITIVE)
     private fun folder(name: String): DocumentFile? {
         val location = context.contentResolver.persistedUriPermissions.single().uri
         return DocumentFile.fromTreeUri(context, location)!!.findFile(name)
@@ -82,10 +84,12 @@ class FullFlowTest {
 
         // 2. Notes folder through Android's own picker
         rule.onNodeWithText("Choose location").performScrollTo().performClick()
-        val use = device.wait(Until.findObject(By.text(Pattern.compile("use this folder", Pattern.CASE_INSENSITIVE))), 20_000)
+        // The button's words differ between Android versions, and older ones ask nothing after it.
+        val use = device.wait(Until.findObject(By.text(button("use this folder|select|allow access to .*"))), 20_000)
         device.executeShellCommand("screencap -p /data/local/tmp/shots/3-picker.png")
+        assertNotNull("The folder picker has no select button", use)
         use.click()
-        device.wait(Until.findObject(By.text(Pattern.compile("allow", Pattern.CASE_INSENSITIVE))), 10_000).click()
+        device.wait(Until.findObject(By.text(button("allow"))), 6_000)?.click()
         waitFor("Open note")
 
         // 3. One-tap log updates the database, the note and the notification
