@@ -3,6 +3,8 @@ P=com.workpaylog.app
 clear() { adb shell pm clear $P; adb shell pm grant $P android.permission.POST_NOTIFICATIONS 2>/dev/null || true; }
 run() { adb shell am instrument -w -e class $P.$1 $P.test/androidx.test.runner.AndroidJUnitRunner | tee -a out/device-test.txt; }
 screen() { adb shell uiautomator dump /sdcard/u.xml >/dev/null; adb shell cat /sdcard/u.xml; }
+# A frozen emulator launcher must not put its own dialog over the app.
+adb shell settings put global hide_error_dialogs 1
 adb shell mkdir -p /sdcard/Documents /data/local/tmp/shots
 adb shell chmod 777 /data/local/tmp/shots
 adb install -r app/build/outputs/apk/debug/app-debug.apk

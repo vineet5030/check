@@ -1,5 +1,6 @@
 package com.workpaylog.app.ui
 
+import android.graphics.Bitmap
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -46,8 +47,11 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -56,6 +60,8 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import com.google.zxing.BarcodeFormat
 import com.google.zxing.EncodeHintType
@@ -66,7 +72,6 @@ import com.workpaylog.app.domain.Hours
 import com.workpaylog.app.domain.HoursBar
 import com.workpaylog.app.domain.WorkStatus
 import kotlin.math.cos
-import kotlin.math.floor
 import kotlin.math.sin
 
 private val PanelShape = RoundedCornerShape(18.dp)
@@ -232,21 +237,22 @@ fun Gauge(minutes: Int, standard: Int, modifier: Modifier = Modifier) {
  */
 @Composable
 fun QrCode(content: String, color: Color, modifier: Modifier = Modifier) {
-    val matrix = remember(content) {
-        QRCodeWriter().encode(
+    // One pixel per square, enlarged by a whole number without smoothing. Drawing the squares one by one
+    // leaves hairlines between them on some screens, and strict scanners then give up.
+    val image = remember(content, color) {
+        val matrix = QRCodeWriter().encode(
             content, BarcodeFormat.QR_CODE, 0, 0,
-            mapOf(
-                EncodeHintType.ERROR_CORRECTION to ErrorCorrectionLevel.M,
-                EncodeHintType.MARGIN to 4,
-            ),
+            mapOf(EncodeHintType.ERROR_CORRECTION to ErrorCorrectionLevel.M, EncodeHintType.MARGIN to 4),
         )
+        val pixels = IntArray(matrix.width * matrix.height) { i ->
+            (if (matrix[i % matrix.width, i / matrix.width]) color else Color.White).toArgb()
+        }
+        Bitmap.createBitmap(pixels, matrix.width, matrix.height, Bitmap.Config.ARGB_8888).asImageBitmap()
     }
     Canvas(modifier.aspectRatio(1f).clip(RoundedCornerShape(12.dp)).background(Color.White)) {
-        val cell = floor(size.width / matrix.width).coerceAtLeast(1f)
-        val edge = (size.width - cell * matrix.width) / 2
-        for (y in 0 until matrix.height) for (x in 0 until matrix.width) {
-            if (matrix[x, y]) drawRect(color, Offset(edge + x * cell, edge + y * cell), Size(cell, cell))
-        }
+        val side = (size.width.toInt() / image.width).coerceAtLeast(1) * image.width
+        val edge = (size.width.toInt() - side) / 2
+        drawImage(image, dstOffset = IntOffset(edge, edge), dstSize = IntSize(side, side), filterQuality = FilterQuality.None)
     }
 }
 
