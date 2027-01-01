@@ -1,0 +1,120 @@
+--------- beginning of main
+01-01 12:32:33.337  5483  5483 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+01-01 12:32:33.340  5483  5483 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+--------- beginning of system
+01-01 12:32:33.341   642   668 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.343   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.344   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.344   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.344   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.355   642  2083 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:32:33.355   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.355   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.355   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.355   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.355   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.355   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.357   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.357   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.357   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.357   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.357   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.357   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:33.364   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:33.365   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:33.471   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:33.472   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:33.573   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:33.573   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:34.460  1319  1319 W ApplicationInfo: Large ApplicationInfo parcel: size=17500 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=2 overlayPaths=2
+01-01 12:32:34.468  5483  5483 W AccessibilityNodeInfoDumper: Fetch time: 9ms
+01-01 12:32:34.470   642  2083 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:32:34.470   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.470   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.470   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.470   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.471   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.471   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.472   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.472   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.472   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.472   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.472  5483  5496 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+01-01 12:32:34.472  5483  5492 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+01-01 12:32:34.472  5483  5493 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+01-01 12:32:34.473   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.474   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.475   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.475   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.475   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.475   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.476   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.476   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:34.500   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:34.500   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:34.612   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:34.612   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:35.407  5501  5501 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+01-01 12:32:35.407  5501  5501 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+01-01 12:32:35.407  5501  5501 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+01-01 12:32:35.410   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:35.410   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:35.410   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:35.410   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:35.444  5501  5502 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: No service published for: persistent_data_block
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: persistent_data_block
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:176)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$91.createService(SystemServiceRegistry.java:1299)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$91.createService(SystemServiceRegistry.java:1296)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$StaticServiceFetcher.getService(SystemServiceRegistry.java:2863)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:2297)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2450)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at android.content.Context.getSystemService(Context.java:4916)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsStorage.isFactoryResetProtectionActive(LockSettingsStorage.java:628)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsService.enforceFrpNotActive(LockSettingsService.java:1320)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsService.setLockCredential(LockSettingsService.java:2083)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at com.android.internal.widget.LockPatternUtils.setLockCredential(LockPatternUtils.java:799)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsShellCommand.runClear(LockSettingsShellCommand.java:306)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsShellCommand.onCommand(LockSettingsShellCommand.java:131)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at android.os.ShellCommand.exec(ShellCommand.java:39)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at com.android.server.locksettings.LockSettingsService.onShellCommand(LockSettingsService.java:3010)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at android.os.Binder.shellCommand(Binder.java:1088)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at android.os.Binder.onTransact(Binder.java:946)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at com.android.internal.widget.ILockSettings$Stub.onTransact(ILockSettings.java:1188)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at android.os.Binder.execTransactInternal(Binder.java:1369)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: 	at android.os.Binder.execTransact(Binder.java:1323)
+01-01 12:32:36.310   642  1962 E SystemServiceRegistry: Manager wrapper not available: persistent_data_block
+01-01 12:32:36.310   642  1962 E LockSettingsStorage: Failed to get PersistentDataBlockManager
+01-01 12:32:36.330   642  1962 W SyntheticPasswordManager: Device does not support weaver
+01-01 12:32:36.333   642  1962 W SyntheticPasswordCrypto: Rollback-resistant keys unavailable.  Falling back to non-rollback-resistant key
+01-01 12:32:36.384   642   642 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 12:32:36.386   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:36.386   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:36.386   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:36.386   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:36.387   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:36.387   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:36.387   642   642 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+01-01 12:32:36.390   642  1184 W ProcessStats: Tracking association SourceState{3abba39 system/1000 ImpFg #6831} whose proc state 5 is better than process ProcessState{7405def com.android.keychain/1000 pkg=com.android.keychain} proc state 14 (7 skipped)
+01-01 12:32:36.431  3582  3582 W TrustAgent: Ignoring trustlet Bluetooth's attempt to change its trust state to the current state which is false. [CONTEXT service_id=84 ]
+01-01 12:32:36.442  3582  3582 W TrustAgent: Ignoring trustlet Place's attempt to change its trust state to the current state which is false. [CONTEXT service_id=84 ]
+01-01 12:32:36.453   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:36.453   497   525 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+01-01 12:32:36.480  1577  5518 W SystemServiceRegistry: No service published for: persistent_data_block
+01-01 12:32:36.488  1577  5519 W FRP     : [FrpUpdateIntentOperation] FRP is not supported for this device / user [CONTEXT service_id=341 ]
