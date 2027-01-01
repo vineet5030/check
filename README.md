@@ -80,6 +80,6 @@ Settings -> Jobs (add, edit, delete) | Notes folder (rename, move, rewrite) | Co
 
 From a terminal: `gradlew testDebugUnitTest assembleRelease`. The APK is written to `app/build/outputs/apk/release/`.
 
-Every push to GitHub builds the app and runs a full test on an Android 11 emulator. Results go to the `ci-results` branch.
+Every push to GitHub builds the app and runs the full test on emulators for Android 8 and 10 to 17. Results go to the `ci-results` and `ci-android-*` branches.
 
 **Keep `keystore/personal.keystore`.** An update installs over the old app, with your records kept, only if it is signed with the same key. The file is not on GitHub. Make a new private key before publishing on Google Play.

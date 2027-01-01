@@ -1,19 +1,16 @@
 package com.workpaylog.app.ui
 
+import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
-import androidx.compose.foundation.layout.ime
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.relocation.BringIntoViewRequester
-import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
@@ -44,7 +41,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.onFocusChanged
-import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -72,6 +68,7 @@ fun EditorScreen(
     var pickDate by rememberSaveable { mutableStateOf(false) }
     var askDelete by rememberSaveable { mutableStateOf(false) }
 
+    val scroll = rememberScrollState()
     Column(Modifier.fillMaxSize().imePadding()) {
         TopAppBar(
             title = { Text(if (state.original == null) "Log a day" else "Edit day") },
@@ -85,7 +82,7 @@ fun EditorScreen(
             },
         )
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(ScreenPadding),
+            Modifier.weight(1f).verticalScroll(scroll).padding(ScreenPadding),
             verticalArrangement = Arrangement.spacedBy(20.dp),
         ) {
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -106,7 +103,7 @@ fun EditorScreen(
             }
             if (state.status != WorkStatus.OFF) HoursInput(state, viewModel)
             PayInput(state, viewModel)
-            NoteInput(state.note, viewModel::setNote)
+            NoteInput(state.note, scroll, viewModel::setNote)
         }
         Button(
             onClick = { viewModel.save(onSaved) },
@@ -133,19 +130,16 @@ fun EditorScreen(
 }
 
 @Composable
-private fun NoteInput(note: String, onChange: (String) -> Unit) {
-    // This is the last field, so scroll it above the keyboard once the keyboard has opened.
-    val position = remember { BringIntoViewRequester() }
+private fun NoteInput(note: String, scroll: ScrollState, onChange: (String) -> Unit) {
     var focused by remember { mutableStateOf(false) }
-    val keyboard = WindowInsets.ime.getBottom(LocalDensity.current)
-    LaunchedEffect(focused, keyboard, note) { if (focused) position.bringIntoView() }
+    // This is the last field. The form can scroll further once the keyboard has taken its space,
+    // so go to the new end then; otherwise the keyboard covers what is being typed.
+    LaunchedEffect(focused, scroll.maxValue) { if (focused) scroll.scrollTo(scroll.maxValue) }
     OutlinedTextField(
         value = note,
         onValueChange = onChange,
         label = { Text("Note (optional)") },
-        modifier = Modifier.fillMaxWidth()
-            .bringIntoViewRequester(position)
-            .onFocusChanged { focused = it.isFocused },
+        modifier = Modifier.fillMaxWidth().onFocusChanged { focused = it.isFocused },
         maxLines = 4,
     )
 }
