@@ -1,0 +1,151 @@
+--------- beginning of main
+01-01 12:30:37.006  7010  7010 W AccessibilityNodeInfoDumper: Fetch time: 125ms
+--------- beginning of system
+01-01 12:30:37.843   523  1753 W ActivityTaskManager: Force removing ActivityRecord{a1a4321 u0 com.workpaylog.app/.MainActivity t19 f}}: app died, no saved state
+01-01 12:30:37.848   523  1753 W InputManager-JNI: Input channel object 'e7de924 com.workpaylog.app/com.workpaylog.app.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 12:30:37.852   523  1753 W ActivityTaskManager: Can't find TaskDisplayArea to determine support for multi window. Task id=19 attached=false
+01-01 12:30:37.852   523  1753 W ActivityTaskManager: Can't find TaskDisplayArea to determine support for multi window. Task id=19 attached=false
+01-01 12:30:37.860   523   557 W ActivityManager: setHasOverlayUi called on unknown pid: 6809
+01-01 12:30:37.865   409   409 E ClientCache: failed to get buffer, invalid process token
+01-01 12:30:37.866   409   409 E BpTransactionCompletedListener: Failed to transact (-32)
+01-01 12:30:37.867   523  1753 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+01-01 12:30:37.867   523  1753 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+01-01 12:30:37.867   523   523 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@d90b851
+01-01 12:30:37.885   523  1753 W ActivityTaskManager: Can't find TaskDisplayArea to determine support for multi window. Task id=20 attached=false
+01-01 12:30:37.886   523   983 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+01-01 12:30:37.886   523   983 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+01-01 12:30:37.886   523   523 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@89ac88e
+01-01 12:30:37.950  7056  7056 W .workpaylog.ap: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:30:37.956   523  2397 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+01-01 12:30:37.956   523  2397 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+01-01 12:30:37.956   523   523 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@90713e
+01-01 12:30:37.956  1449  1449 E HwDetectorWithState: a: 3
+01-01 12:30:37.963   523   983 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+01-01 12:30:37.963   523   983 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+01-01 12:30:37.963   523   523 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@b93c0b5
+01-01 12:30:38.332  7056  7056 W .workpaylog.ap: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (unsupported, reflection, allowed)
+01-01 12:30:38.377  7056  7072 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-01 12:30:38.394   409   415 E HWComposer: getSupportedContentTypes: getSupportedContentTypes failed for display 4619827259835644672: Unsupported (8)
+01-01 12:30:38.399  7056  7072 W Gralloc4: allocator 4.x is not supported
+01-01 12:30:38.542   523  2397 W InputManager-JNI: Input channel object 'e4250cb Splash Screen com.workpaylog.app (client)' was disposed without first being removed with the input manager!
+01-01 12:30:38.639   523   833 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (108065)
+01-01 12:30:38.794   763   763 W AuthController: Task stack changed, current client: com.android.settings
+01-01 12:30:38.820   763   763 W AuthController: Task stack changed, current client: com.android.settings
+01-01 12:30:39.044  1360  1360 W Keyboard: Keyboard.getKeyboardViewHelper():604 null helper is returned: keyboardDef=KeyboardDef{className=.latin.keyboard.LatinNumberKeyboard, id=#0x7f0b0648, initialStates=0, keyboardViewDefs=[jsd{direction=LOCALE, id=#0x7f0b0139, isScalable=false, layoutId=#0x7f0e0307, type=HEADER, touchable=true}, jsd{direction=null, id=#0x7f0b0139, isScalable=true, layoutId=#0x7f0e0343, type=BODY, touchable=true}], keyTextSizeRatio=1.0, persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e03b5, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[jjj@f1b4f17, jjj@383df04, null], 
+01-01 12:30:39.050  1360  1360 W Keyboard: Keyboard.getKeyboardViewHelper():604 null helper is returned: keyboardDef=KeyboardDef{className=.latin.keyboard.LatinNumberKeyboard, id=#0x7f0b0648, initialStates=0, keyboardViewDefs=[jsd{direction=LOCALE, id=#0x7f0b0139, isScalable=false, layoutId=#0x7f0e0307, type=HEADER, touchable=true}, jsd{direction=null, id=#0x7f0b0139, isScalable=true, layoutId=#0x7f0e0343, type=BODY, touchable=true}], keyTextSizeRatio=1.0, persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e03b5, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[jjj@f1b4f17, jjj@383df04, null], 
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: Exception in upload method
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.q.d: Error code: 656394 | null
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.n.fZ(SourceFile:1)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.k.a.n.fZ(SourceFile:2)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.logger.g.a.a.j.fZ(SourceFile:3)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.common.w.a.bv.run(SourceFile:6)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bt.b(SourceFile:1)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bw.run(SourceFile:1)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.ab.run(SourceFile:1)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.n.run(SourceFile:2)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.d.run(SourceFile:2)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:920)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: Caused by: java.util.concurrent.TimeoutException
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.w.run(SourceFile:2)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.k.a.k.run(SourceFile:2)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.logger.g.a.a.l.p(SourceFile:2)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.logger.g.a.a.h.run(Unknown Source:4)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bt.b(SourceFile:1)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bw.run(SourceFile:1)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.r.run(SourceFile:1)
+01-01 12:30:42.145  1760  1900 E cr_CronetUrlRequestContext: 	... 5 more
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: Exception in upload method
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.q.d: Error code: 656394 | null
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.n.fZ(SourceFile:1)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.k.a.n.fZ(SourceFile:2)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.logger.g.a.a.j.fZ(SourceFile:3)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.common.w.a.bv.run(SourceFile:6)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bt.b(SourceFile:1)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bw.run(SourceFile:1)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.ab.run(SourceFile:1)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.n.run(SourceFile:2)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.d.run(SourceFile:2)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:920)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: Caused by: java.util.concurrent.TimeoutException
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.w.run(SourceFile:2)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.k.a.k.run(SourceFile:2)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.logger.g.a.a.l.p(SourceFile:2)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.logger.g.a.a.h.run(Unknown Source:4)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bt.b(SourceFile:1)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bw.run(SourceFile:1)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.r.run(SourceFile:1)
+01-01 12:30:42.462  1760  1900 E cr_CronetUrlRequestContext: 	... 5 more
+01-01 12:30:43.538   523   555 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+01-01 12:30:45.558   523   555 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+01-01 12:30:45.685   523   620 W InputManager-JNI: Input channel object '969b6b2 BiometricPrompt (client)' was disposed without first being removed with the input manager!
+01-01 12:30:45.704   523  2397 W InputManager-JNI: Input channel object '2532d81 com.android.settings/com.android.settings.password.ConfirmDeviceCredentialActivity (client)' was disposed without first being removed with the input manager!
+01-01 12:30:45.705   997  1021 W System  : A resource failed to call release. 
+01-01 12:30:45.705   997  1021 W System  : A resource failed to call release. 
+01-01 12:30:45.705   997  1021 W System  : A resource failed to call release. 
+01-01 12:30:45.705   997  1021 W System  : A resource failed to call release. 
+01-01 12:30:45.705   997  1021 W System  : A resource failed to call release. 
+01-01 12:30:45.705   997  1021 W System  : A resource failed to call release. 
+01-01 12:30:45.820  5568  7107 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+01-01 12:30:45.826  5568  7107 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+01-01 12:30:45.828  5568  7104 W Vision  : Request for optional module download of ocr failed. Request again.
+--------- beginning of kernel
+01-01 12:30:46.711     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+01-01 12:30:46.895   523  1753 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+01-01 12:30:46.895   523  1753 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+01-01 12:30:46.899   523  1753 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+01-01 12:30:46.900   523  1753 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+01-01 12:30:46.904   523  1753 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+01-01 12:30:46.904   523  1753 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+01-01 12:30:47.156   523   565 W ActivityManager: Stopping service due to app idle: u0a135 -1m19s950ms com.google.pixel.exo/.core.PersistentService
+01-01 12:30:47.159  4888  4888 E ActivityThread: Service com.google.pixel.exo.core.PersistentService has leaked ServiceConnection com.google.pixel.exo.core.PersistentService$1@7626a74 that was originally bound here
+01-01 12:30:47.159  4888  4888 E ActivityThread: android.app.ServiceConnectionLeaked: Service com.google.pixel.exo.core.PersistentService has leaked ServiceConnection com.google.pixel.exo.core.PersistentService$1@7626a74 that was originally bound here
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.app.LoadedApk$ServiceDispatcher.<init>(LoadedApk.java:1934)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.app.LoadedApk.getServiceDispatcherCommon(LoadedApk.java:1806)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.app.LoadedApk.getServiceDispatcher(LoadedApk.java:1785)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.app.ContextImpl.bindServiceCommon(ContextImpl.java:1966)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.app.ContextImpl.bindService(ContextImpl.java:1897)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.content.ContextWrapper.bindService(ContextWrapper.java:812)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at com.google.pixel.exo.core.PersistentService.bindToWirecutter(PersistentService.java:131)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at com.google.pixel.exo.core.PersistentService.onStartCommand(PersistentService.java:121)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.app.ActivityThread.handleServiceArgs(ActivityThread.java:4639)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.app.ActivityThread.access$2000(ActivityThread.java:247)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2091)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.os.Looper.loopOnce(Looper.java:201)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.os.Looper.loop(Looper.java:288)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at android.app.ActivityThread.main(ActivityThread.java:7839)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at java.lang.reflect.Method.invoke(Native Method)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+01-01 12:30:47.159  4888  4888 E ActivityThread: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1003)
+01-01 12:30:47.160   523  2398 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@fb9e4a0
+01-01 12:30:48.596  7109  7109 W app_process: type=1400 audit(0.0:163): avc: denied { read } for name="u:object_r:odsign_prop:s0" dev="tmpfs" ino=206 scontext=u:r:shell:s0 tcontext=u:object_r:odsign_prop:s0 tclass=file permissive=0
+01-01 12:30:48.600  7109  7109 W libc    : Access denied finding property "odsign.verification.success"
+01-01 12:30:48.601  7109  7109 W app_process: ART APEX data files are untrusted.
+01-01 12:30:48.635  7109  7109 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:30:48.636  7109  7109 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*1585996318])
+01-01 12:30:49.674  7109  7109 W AccessibilityNodeInfoDumper: Fetch time: 26ms
+01-01 12:30:50.889  7132  7132 W libc    : Access denied finding property "odsign.verification.success"
+01-01 12:30:50.890  7132  7132 W app_process: ART APEX data files are untrusted.
+01-01 12:30:50.884  7132  7132 W app_process: type=1400 audit(0.0:164): avc: denied { read } for name="u:object_r:odsign_prop:s0" dev="tmpfs" ino=206 scontext=u:r:shell:s0 tcontext=u:object_r:odsign_prop:s0 tclass=file permissive=0
+01-01 12:30:50.924  7132  7132 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:30:50.933   523   619 E LockSettingsService: Caller pid 7132 Caller uid 2000
+01-01 12:30:50.946   523   619 W ActivityManager: UserLifecycleEvent 5 received without an active userJourneySession.
+01-01 12:30:51.053   188  6109 E keystore2: keystore2::error: In generate_key.
+01-01 12:30:51.053   188  6109 E keystore2: 
+01-01 12:30:51.053   188  6109 E keystore2: Caused by:
+01-01 12:30:51.053   188  6109 E keystore2:     0: While generating Key without explicit attestation key.
+01-01 12:30:51.053   188  6109 E keystore2:     1: Error::Km(ErrorCode(-67))
+01-01 12:30:51.053   181   181 E vold    : keystore2 Keystore generateKey returned service specific error: -67
+01-01 12:30:51.053   181   181 W vold    : Failed to generate rollback-resistant key.  This is expected if keymaster doesn't support rollback resistance.  Falling back to non-rollback-resistant key.
+01-01 12:30:51.076   523  2399 W system_server: Long monitor contention with owner Binder:523_3 (619) at void com.android.server.locksettings.SyntheticPasswordManager.initWeaverService()(SyntheticPasswordManager.java:424) waiters=0 in int com.android.server.locksettings.LockSettingsService.getCredentialTypeInternal(int) for 127ms
+01-01 12:30:51.088  7150  7150 W ndroid.keychai: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:30:51.089  5410  5410 W TrustAgent: Ignoring trustlet Bluetooth's attempt to change its trust state to the current state which is false. [CONTEXT service_id=84 ]
+01-01 12:30:51.090  5410  5410 W TrustAgent: Ignoring trustlet Place's attempt to change its trust state to the current state which is false. [CONTEXT service_id=84 ]
