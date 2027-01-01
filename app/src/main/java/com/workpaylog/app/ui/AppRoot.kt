@@ -53,17 +53,15 @@ private fun visitRoute(id: Long, received: Boolean = false, amountMinor: Long = 
 @Composable
 fun AppRoot(viewModel: MainViewModel) {
     val profiles by viewModel.profiles.collectAsStateWithLifecycle()
+    val settings by viewModel.settingsState.collectAsStateWithLifecycle()
     val locked by viewModel.locked.collectAsStateWithLifecycle()
-    Surface(Modifier.fillMaxSize().background(Seva.screen), color = Color.Transparent) {
+    Surface(Modifier.fillMaxSize().background(Seva.screen), color = Color.Transparent, contentColor = Seva.ink) {
         val jobs = profiles
         when {
             jobs == null -> Unit
-            // Nothing to protect yet, so a new user is not asked to unlock an empty app.
-            jobs.isEmpty() -> {
-                LaunchedEffect(Unit) { viewModel.unlock() }
-                ProfileScreen(profileId = 0, firstRun = true, onDone = {})
-            }
+            jobs.isEmpty() -> ProfileScreen(profileId = 0, firstRun = true, onDone = {})
             locked -> LockScreen(viewModel::unlock)
+            settings.appLock == null && phoneHasLock() -> LockOffer(viewModel::setAppLock)
             else -> MainNavigation(viewModel)
         }
     }
@@ -88,6 +86,7 @@ private fun MainNavigation(viewModel: MainViewModel) {
 
     Scaffold(
         containerColor = Color.Transparent,
+        contentColor = Seva.ink,
         snackbarHost = { SnackbarHost(snackbar) },
         bottomBar = { if (Tab.entries.any { it.route == route }) BottomBar(nav, route) },
     ) { padding ->

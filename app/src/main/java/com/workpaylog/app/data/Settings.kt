@@ -18,7 +18,8 @@ data class SettingsState(
     val upiId: String,
     /** Index into the QR colours on the profile screen. */
     val qrStyle: Int,
-    val appLock: Boolean,
+    /** Null until the user has been asked. Only turned on after the phone's own check has worked once. */
+    val appLock: Boolean?,
 )
 
 class Settings(context: Context) {
@@ -49,7 +50,7 @@ class Settings(context: Context) {
         userName = prefs.getString("name", null).orEmpty(),
         upiId = prefs.getString("upi", null).orEmpty(),
         qrStyle = prefs.getInt("qr", 0),
-        appLock = prefs.getBoolean("lock", true),
+        appLock = if ("lock" in prefs) prefs.getBoolean("lock", false) else null,
     )
 
     companion object {

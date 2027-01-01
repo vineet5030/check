@@ -80,7 +80,7 @@ class MainViewModel(private val repository: WorkRepository, private val settings
 
     private var saving = false
     private var leftAt: Long? = null
-    private val _locked = MutableStateFlow(settings.state.value.appLock)
+    private val _locked = MutableStateFlow(settings.state.value.appLock == true)
     val locked: StateFlow<Boolean> = _locked
 
     val visits: StateFlow<List<Visit>> =
@@ -162,7 +162,7 @@ class MainViewModel(private val repository: WorkRepository, private val settings
     /** Locks again after two minutes away; shorter trips, such as to the folder picker, do not. */
     fun onForeground() {
         val away = leftAt?.let { SystemClock.elapsedRealtime() - it } ?: 0
-        if (away > RELOCK_AFTER_MS && settings.state.value.appLock) _locked.value = true
+        if (away > RELOCK_AFTER_MS && settings.state.value.appLock == true) _locked.value = true
         refresh()
     }
 

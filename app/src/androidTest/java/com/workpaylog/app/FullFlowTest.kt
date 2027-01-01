@@ -20,6 +20,7 @@ import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTextReplacement
 import androidx.documentfile.provider.DocumentFile
+import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.uiautomator.By
@@ -77,6 +78,17 @@ class FullFlowTest {
         val end = System.currentTimeMillis() + 15_000
         while (System.currentTimeMillis() < end && !note(folder).contains(text)) Thread.sleep(300)
         assertTrue("Expected '$text' in:\n${note(folder)}", note(folder).contains(text))
+    }
+    /** Reads the code off the screen the way another phone would. */
+    private fun waitForQr(expected: String) {
+        Espresso.closeSoftKeyboard()
+        var last = "nothing"
+        rule.waitUntil("The QR code on screen reads $expected", 15_000) {
+            rule.onNodeWithTag("qr").performScrollTo()
+            rule.waitForIdle()
+            last = runCatching { scanQr() }.getOrElse { it.toString() }
+            last == expected
+        }
     }
     private fun scanQr(): String {
         val image = rule.onNodeWithTag("qr").captureToImage().asAndroidBitmap()
@@ -146,10 +158,10 @@ class FullFlowTest {
         type2("dialog-field", "ramesh.test@okbank")
         tap("dialog-save")
         waitForTag("qr")
-        assertEquals("upi://pay?pa=ramesh.test@okbank&pn=Ramesh&cu=INR", scanQr())
+        waitForQr("upi://pay?pa=ramesh.test@okbank&pn=Ramesh&cu=INR")
         type("qr-amount", "1250")
-        rule.waitForIdle()
-        assertEquals("upi://pay?pa=ramesh.test@okbank&pn=Ramesh&am=1250.00&cu=INR", scanQr())
+        waitForQr("upi://pay?pa=ramesh.test@okbank&pn=Ramesh&am=1250.00&cu=INR")
+        shot("4-pay")
 
         // 6. Record that payment, then a devotee whose payment is still due
         tapScrolled("received")
@@ -160,7 +172,6 @@ class FullFlowTest {
         rule.waitUntil("Received today is ₹1,250", 10_000) {
             rule.onAllNodesWithText("₹1,250").fetchSemanticsNodes().isNotEmpty()
         }
-        shot("4-pay")
         tap("tab-visits")
         tap("add-visit")
         type("visit-name", "Manju")

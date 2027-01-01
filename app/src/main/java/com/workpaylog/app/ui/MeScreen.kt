@@ -88,7 +88,13 @@ fun MeScreen(viewModel: MainViewModel, onEditJob: (Long) -> Unit) {
         }
         NotesCard(viewModel) { editing = Editing.FOLDER }
         Panel {
-            Toggle("ऐप लॉक / App lock", "फोन के फिंगरप्रिंट या PIN से खुलेगा", settings.appLock, viewModel::setAppLock)
+            val check = rememberPhoneCheck(
+                onPassed = { viewModel.setAppLock(true) },
+                onNoLock = { viewModel.show("पहले फोन की सेटिंग में स्क्रीन लॉक लगाएं") },
+            )
+            Toggle("ऐप लॉक / App lock", "फोन के फिंगरप्रिंट या PIN से खुलेगा", settings.appLock == true) { on ->
+                if (on) check() else viewModel.setAppLock(false)
+            }
             Toggle("सूचना संदेश / Confirmations", "सेव होने पर सूचना मिलेगी", settings.confirmations, viewModel::setConfirmations)
         }
     }
