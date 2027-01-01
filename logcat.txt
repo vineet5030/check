@@ -1,0 +1,187 @@
+--------- beginning of main
+--------- beginning of system
+01-01 12:31:27.004  1919  1919 W ActivityManager: Unable to start service Intent { act=android.service.appprediction.AppPredictionService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiPredictionService } U=0: not found
+01-01 12:31:27.004  1919  1919 W RemoteAppPredictionService: could not bind to Intent { act=android.service.appprediction.AppPredictionService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiPredictionService } using flags 67108865
+01-01 12:31:27.073  1919  1939 W ActivityManager: setHasOverlayUi called on unknown pid: 7336
+01-01 12:31:27.140  1919  1944 E memtrack: Couldn't load memtrack module
+01-01 12:31:27.140  1919  1944 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:31:27.183  3929  3978 W SessionLifecycleManager: Handover failed. Creating new session controller.
+01-01 12:31:27.265  1919  2214 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:27.265  1919  2214 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:27.387  7435  7435 E .workpaylog.ap: Unknown bits set in runtime_flags: 0x8000
+01-01 12:31:27.387  7435  7435 W .workpaylog.ap: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:31:27.462  1919  2214 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:27.496  1919  2214 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:27.555  1919  1940 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:27.555  1919  1940 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:27.596  1919  1944 E memtrack: Couldn't load memtrack module
+01-01 12:31:27.596  1919  1944 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:31:27.627  1919  3002 W ActivityTaskManager: getTaskSnapshot: taskId=12 not found
+01-01 12:31:27.693  1716  2526 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+01-01 12:31:27.693  1716  2526 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+01-01 12:31:27.707  7435  7456 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+01-01 12:31:27.748  3929  4069 W LocationOracle: No location history returned by ContextManager
+01-01 12:31:27.690  7435  7435 W RenderThread: type=1400 audit(0.0:153): avc: denied { write } for name="property_service" dev="tmpfs" ino=721 scontext=u:r:untrusted_app:s0:c146,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.workpaylog.app
+01-01 12:31:27.799  3929  3978 E MicroDetectionWorker: Stale runnable..ignoring
+01-01 12:31:27.804  2063  3527 W GCoreFlp: No location to return for getLastLocation()
+01-01 12:31:27.878  2063  4200 W ctxmgr  : [AclManager] No 3 for (accnt=account#-517948760#, com.google.android.gms(10118):UserVelocityProducer, vrsn=202414023, 0, 3pPkg = null ,  3pMdlId = null ,  pid = 2063). Was: 3 for 1, account#-517948760# [CONTEXT service_id=47 ]
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: exception when setting module id
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: java.lang.IllegalStateException: Unable to get current module info in ModuleManager created with non-module Context
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at com.google.android.chimera.config.ModuleManager.getCurrentModule(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at aewd.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at aewg.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at aeso.a(Unknown Source:0)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at rpm.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at rlv.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at rlt.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at rok.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at rok.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):6)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at rok.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):63)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at roo.handleMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):71)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at android.os.Handler.dispatchMessage(Handler.java:103)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at aekz.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at aekz.dispatchMessage(:com.google.android.gms@202414023@20.24.14 (040800-319035315):14)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at android.os.Looper.loop(Looper.java:214)
+01-01 12:31:27.892  2063  2477 E ModuleIdSetter: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-01 12:31:27.919  2063  3527 W GCoreFlp: No location to return for getLastLocation()
+01-01 12:31:27.964  7435  7435 W .workpaylog.ap: Accessing hidden method Landroid/view/View;->getViewRootImpl()Landroid/view/ViewRootImpl; (greylist, reflection, allowed)
+01-01 12:31:27.964  7435  7435 W .workpaylog.ap: Accessing hidden field Landroid/view/View$AttachInfo;->mVisibleInsets:Landroid/graphics/Rect; (greylist, reflection, allowed)
+01-01 12:31:27.964  7435  7435 W .workpaylog.ap: Accessing hidden field Landroid/view/ViewRootImpl;->mAttachInfo:Landroid/view/View$AttachInfo; (greylist, reflection, allowed)
+01-01 12:31:27.965  7435  7435 W .workpaylog.ap: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (greylist, reflection, allowed)
+01-01 12:31:27.973  2063  3527 W GCoreFlp: No location to return for getLastLocation()
+01-01 12:31:28.065  2063  7332 E cklt    : *~*~*~ Channel {0} was not shutdown properly!!! ~*~*~*
+01-01 12:31:28.065  2063  7332 E cklt    :     Make sure to call shutdown()/shutdownNow() and wait until awaitTermination() returns true.
+01-01 12:31:28.065  2063  7332 E cklt    : java.lang.RuntimeException: ManagedChannel allocation site
+01-01 12:31:28.065  2063  7332 E cklt    : 	at ckls.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+01-01 12:31:28.065  2063  7332 E cklt    : 	at cklt.<init>(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+01-01 12:31:28.065  2063  7332 E cklt    : 	at ckfk.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):21)
+01-01 12:31:28.065  2063  7332 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):29)
+01-01 12:31:28.065  2063  7332 E cklt    : 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):52)
+01-01 12:31:28.065  2063  7332 E cklt    : 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:31:28.065  2063  7332 E cklt    : 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+01-01 12:31:28.065  2063  7332 E cklt    : 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+01-01 12:31:28.065  2063  7332 E cklt    : 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+01-01 12:31:28.065  2063  7332 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+01-01 12:31:28.065  2063  7332 E cklt    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+01-01 12:31:28.065  2063  7332 E cklt    : 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:31:28.065  2063  7332 E cklt    : 	at java.lang.Thread.run(Thread.java:919)
+01-01 12:31:28.068  7435  7455 W Gralloc3: mapper 3.x is not supported
+01-01 12:31:28.103  2063  5315 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+01-01 12:31:28.103  2063  5315 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+01-01 12:31:28.103  2063  5315 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:31:28.129  2063  5315 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+01-01 12:31:28.129  2063  5315 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+01-01 12:31:28.129  2063  5315 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:31:28.180  2063  3527 W GCoreFlp: No location to return for getLastLocation()
+01-01 12:31:28.233  2063  2063 E BeaconBle: Missing BluetoothAdapter [CONTEXT service_id=111 ]
+01-01 12:31:28.240  2063  7464 W LogUtils: [Places]: ?: Failed to download inference model weights SLS
+01-01 12:31:28.240  2063  7464 W LogUtils: ckdr: NOT_FOUND: Requested entity was not found.
+01-01 12:31:28.240  2063  7464 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+01-01 12:31:28.240  2063  7464 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+01-01 12:31:28.240  2063  7464 W LogUtils: 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:31:28.240  2063  7464 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+01-01 12:31:28.240  2063  7464 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+01-01 12:31:28.240  2063  7464 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+01-01 12:31:28.240  2063  7464 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+01-01 12:31:28.240  2063  7464 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+01-01 12:31:28.240  2063  7464 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+01-01 12:31:28.240  2063  7464 W LogUtils: 	at java.lang.Thread.run(Thread.java:919)
+01-01 12:31:28.240  2063  7464 W LogUtils: 
+01-01 12:31:28.240  2063  7464 W LogUtils: [CONTEXT service_id=253 ]
+01-01 12:31:28.240  2063  7464 W PlacesLogger: [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+01-01 12:31:28.249  2063  3527 W GCoreFlp: No location to return for getLastLocation()
+01-01 12:31:28.416  2063  2063 E BeaconBle: Scan couldn't start for Places [CONTEXT service_id=111 ]
+01-01 12:31:28.458  2063  2063 W Places  : BLE failure while scanning - code 5
+01-01 12:31:28.520  3929  3978 W SearchServiceCore: Abort, client detached.
+01-01 12:31:28.966  1919  3118 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:28.978  1919  3118 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:28.980  7209  7209 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@1033db6
+01-01 12:31:29.090  1919  3118 W ActivityTaskManager: Duplicate finish request for ActivityRecord{b3134f6 u0 com.android.settings/.password.ConfirmDeviceCredentialActivity t13 f}
+01-01 12:31:29.118  1919  2102 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:29.122  1919  2102 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:29.129  7209  7209 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@4265e1c
+01-01 12:31:29.194  7209  7236 W TileUtils: Found com.android.settings.Settings$DataUsageSummaryActivity for intent Intent { act=com.android.settings.action.SETTINGS pkg=com.android.settings } missing metadata com.android.settings.category
+01-01 12:31:29.321  1919  1940 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:29.339  1919  1940 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:31.472  1919  1944 E memtrack: Couldn't load memtrack module
+01-01 12:31:31.472  1919  1944 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:31:32.474  1919  1944 E memtrack: Couldn't load memtrack module
+01-01 12:31:32.474  1919  1944 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:31:32.476  1919  1944 E memtrack: Couldn't load memtrack module
+01-01 12:31:32.477  1919  1944 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:31:32.815  1919  1944 E memtrack: Couldn't load memtrack module
+01-01 12:31:32.815  1919  1944 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:31:33.066  1919  1944 E memtrack: Couldn't load memtrack module
+01-01 12:31:33.066  1919  1944 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:31:33.391  7479  7479 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 12:31:33.391  7479  7479 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 12:31:33.380  7479  7479 W app_process: type=1400 audit(0.0:154): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=627 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+01-01 12:31:33.380  7479  7479 W app_process: type=1400 audit(0.0:156): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=627 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+01-01 12:31:33.391  7479  7479 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 12:31:33.435  7479  7479 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:31:33.443  7479  7479 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+01-01 12:31:33.547  2330  2344 W System  : A resource failed to call close. 
+01-01 12:31:33.547  2330  2344 W System  : A resource failed to call close. 
+01-01 12:31:33.547  2330  2344 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.google.android.gms/databases/lighter_registration.db' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+01-01 12:31:33.547  2330  2344 W System  : A resource failed to call close. 
+01-01 12:31:33.638  2063  2735 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+01-01 12:31:33.638  2063  2735 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+01-01 12:31:33.689  2063  3527 W GCoreFlp: No location to return for getLastLocation()
+01-01 12:31:34.676  1919  1944 E memtrack: Couldn't load memtrack module
+01-01 12:31:34.676  1919  1944 W android.os.Debug: failed to get memory consumption info: -1
+01-01 12:31:35.540  7498  7498 W app_process: type=1400 audit(0.0:157): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=627 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+01-01 12:31:35.540  7498  7498 W app_process: type=1400 audit(0.0:159): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=627 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+01-01 12:31:35.542  7498  7498 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 12:31:35.542  7498  7498 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 12:31:35.542  7498  7498 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 12:31:35.582  7498  7498 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:31:35.593  7498  7498 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+01-01 12:31:35.601  1919  3115 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:35.601  1919  3115 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:35.606  1919  3188 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:35.607  1919  3188 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:35.877  1919  1940 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:35.878  1919  1940 W InputReader: Device has associated, but no associated display id.
+01-01 12:31:35.957  1919  1919 W BiometricService: onCDCAError null! Error: 10 Authentication canceled
+01-01 12:31:38.106  1919  1919 W Telecom : Logging: Stale Sessions Cleaned:
+01-01 12:31:38.106  1919  1919 W Telecom : CM.CCCR@AFE
+01-01 12:31:38.106  1919  1919 W Telecom : 	CM.CCCR->CM.UECNT@AFE
+01-01 12:31:38.106  1919  1919 W Telecom : 		CM.CCCR->CM.UECNT@AFE
+01-01 12:31:38.106  1919  1919 W Telecom : 			CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@AFE
+01-01 12:31:38.327  1786  1786 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+01-01 12:31:38.357  1793  1793 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+01-01 12:31:38.481  3929  3978 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+01-01 12:31:38.740  7510  7510 W app_process: type=1400 audit(0.0:160): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=627 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+01-01 12:31:38.749  7510  7510 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 12:31:38.740  7510  7510 W app_process: type=1400 audit(0.0:161): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=627 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+01-01 12:31:38.749  7510  7510 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 12:31:38.740  7510  7510 W app_process: type=1400 audit(0.0:162): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=627 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+01-01 12:31:38.749  7510  7510 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 12:31:38.786  7510  7510 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:31:38.795  7510  7510 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+01-01 12:31:39.835  7510  7510 W AccessibilityNodeInfoDumper: Fetch time: 2ms
+01-01 12:31:39.837  1919  3002 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@6ead895
+01-01 12:31:39.996  7529  7529 W Gralloc3: mapper 3.x is not supported
+01-01 12:31:40.230  7531  7531 W app_process: type=1400 audit(0.0:163): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=627 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+01-01 12:31:40.233  7531  7531 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-01 12:31:40.230  7531  7531 W app_process: type=1400 audit(0.0:164): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=627 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+01-01 12:31:40.233  7531  7531 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-01 12:31:40.230  7531  7531 W app_process: type=1400 audit(0.0:165): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=627 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+01-01 12:31:40.234  7531  7531 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-01 12:31:40.270  7531  7531 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:31:40.280  7531  7531 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+01-01 12:31:40.292  1693  1693 E GoldfishGatekeeper: called verify with gate keeper 0x774de6a09050 device 0x774de68bd000
+01-01 12:31:40.296  1693  1693 E GoldfishGatekeeper: called verify with gate keeper 0x774de6a09050 device 0x774de68bd000
+01-01 12:31:40.297  1693  1693 E GoldfishGatekeeper: called verify with gate keeper 0x774de6a09050 device 0x774de68bd000
+01-01 12:31:40.303  1919  7145 W KeySyncTask: No recovery agent initialized for user 0
+01-01 12:31:40.315  1693  1693 E GoldfishGatekeeper: called verify with gate keeper 0x774de6a09050 device 0x774de68bd000
+01-01 12:31:40.322  1693  1693 E GoldfishGatekeeper: called verify with gate keeper 0x774de6a09050 device 0x774de68bd000
+01-01 12:31:40.333  1693  1693 E GoldfishGatekeeper: called enroll with gate keeper 0x774de6a09050 device 0x774de68bd000
+01-01 12:31:40.369  1693  1693 E GoldfishGatekeeper: called verify with gate keeper 0x774de6a09050 device 0x774de68bd000
+01-01 12:31:40.414  1576  1576 W vold    : Tried to unlock already-unlocked key for user 0
+01-01 12:31:40.419  1576  1576 W RefBase : CallStack::getCurrentInternal not linked, returning null
+01-01 12:31:40.419  1576  1576 W RefBase : CallStack::logStackInternal not linked
+01-01 12:31:40.440  1919  7145 W KeySyncTask: Credentials are not set for user 0
+01-01 12:31:40.440  1919  1919 W Looper  : Slow dispatch took 117ms main h=android.os.Handler c=com.android.server.locksettings.-$$Lambda$LockSettingsService$lWTrcqR9gZxL-pxwBbtvTGqAifU@4d85d67 m=0
+01-01 12:31:40.468  7557  7557 W ndroid.keychai: Unexpected CPU variant for X86 using defaults: x86_64
+01-01 12:31:40.490  2063  2063 W TrustAgent: TAG: TrustAgent. [AbstractTrustletService] Trustlet Place attempted to change trust state when canProvideTrust state is false (ignored). [CONTEXT service_id=84 ]
