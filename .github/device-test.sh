@@ -14,8 +14,15 @@ clear; run UpgradeTest
 adb shell locksettings set-pin 2580
 run LockTest
 adb shell am force-stop $P; adb shell am start -W -n $P/.MainActivity; sleep 5
-adb shell input text 2580; adb shell input keyevent ENTER; sleep 5
-screen > out/unlocked.xml
+for try in 1 2 3; do
+  adb shell input text 2580; adb shell input keyevent ENTER; sleep 5
+  screen > out/unlocked.xml
+  # Back at the app's own login page: press its button, as a person would.
+  B=$(grep -o 'text="फिंगरप्रिंट या PIN से खोलें"[^>]*bounds="[^"]*"' out/unlocked.xml | grep -oE '[0-9]+' | tail -4 | tr '\n' ' ')
+  [ -z "$B" ] && break
+  echo "LOCK-TRY $try" | tee -a out/device-test.txt
+  set -- $B; adb shell input tap $((($1 + $3) / 2)) $((($2 + $4) / 2)); sleep 4
+done
 adb shell am force-stop $P; adb shell am start -W -n $P/.MainActivity; sleep 5
 adb shell input keyevent BACK; sleep 2; adb shell input keyevent BACK; sleep 3
 screen > out/locked.xml

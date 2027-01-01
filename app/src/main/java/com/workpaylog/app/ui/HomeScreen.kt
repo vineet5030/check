@@ -76,7 +76,7 @@ fun HomeScreen(
         Panel(onClick = onVisits) {
             Small("भक्तों से मुलाकात / Devotees met")
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Row(horizontalArrangement = Arrangement.spacedBy((-16).dp)) {
+                if (state.visits.isNotEmpty()) Row(horizontalArrangement = Arrangement.spacedBy((-16).dp)) {
                     state.visits.take(3).forEach { Avatar(it.name, it.id) }
                 }
                 Column(Modifier.weight(1f)) {

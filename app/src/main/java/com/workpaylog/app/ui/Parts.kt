@@ -226,14 +226,16 @@ fun Gauge(minutes: Int, standard: Int, modifier: Modifier = Modifier) {
     }
 }
 
-/** A QR code on white with the quiet border that scanners need. */
+/**
+ * A QR code on white with the quiet border that scanners need. [content] must be plain ASCII: naming a
+ * character set would add a marker to the code that some UPI apps cannot read.
+ */
 @Composable
 fun QrCode(content: String, color: Color, modifier: Modifier = Modifier) {
     val matrix = remember(content) {
         QRCodeWriter().encode(
             content, BarcodeFormat.QR_CODE, 0, 0,
             mapOf(
-                EncodeHintType.CHARACTER_SET to "UTF-8",
                 EncodeHintType.ERROR_CORRECTION to ErrorCorrectionLevel.M,
                 EncodeHintType.MARGIN to 4,
             ),

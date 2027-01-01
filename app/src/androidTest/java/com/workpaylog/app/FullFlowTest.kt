@@ -3,10 +3,9 @@ package com.workpaylog.app
 import android.Manifest
 import android.app.NotificationManager
 import android.content.Context
+import android.graphics.Bitmap
 import android.os.Build
-import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.assertIsNotEnabled
-import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
@@ -27,6 +26,7 @@ import androidx.test.uiautomator.By
 import androidx.test.uiautomator.UiDevice
 import androidx.test.uiautomator.Until
 import com.google.zxing.BinaryBitmap
+import com.google.zxing.DecodeHintType
 import com.google.zxing.RGBLuminanceSource
 import com.google.zxing.common.HybridBinarizer
 import com.google.zxing.qrcode.QRCodeReader
@@ -87,15 +87,17 @@ class FullFlowTest {
             rule.onNodeWithTag("qr").performScrollTo()
             rule.waitForIdle()
             last = runCatching { scanQr() }.getOrElse { it.toString() }
+            if (last != expected) Thread.sleep(300)
             last == expected
         }
     }
     private fun scanQr(): String {
-        val image = rule.onNodeWithTag("qr").captureToImage().asAndroidBitmap()
-        val pixels = IntArray(image.width * image.height)
-        image.getPixels(pixels, 0, image.width, 0, 0, image.width, image.height)
-        val source = RGBLuminanceSource(image.width, image.height, pixels)
-        return QRCodeReader().decode(BinaryBitmap(HybridBinarizer(source))).text
+        val screen = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot()
+            .copy(Bitmap.Config.ARGB_8888, false)
+        val pixels = IntArray(screen.width * screen.height)
+        screen.getPixels(pixels, 0, screen.width, 0, 0, screen.width, screen.height)
+        val source = RGBLuminanceSource(screen.width, screen.height, pixels)
+        return QRCodeReader().decode(BinaryBitmap(HybridBinarizer(source)), mapOf(DecodeHintType.TRY_HARDER to true)).text
     }
 
     @Test fun everythingWorksTogether() {
@@ -162,6 +164,11 @@ class FullFlowTest {
         type("qr-amount", "1250")
         waitForQr("upi://pay?pa=ramesh.test@okbank&pn=Ramesh&am=1250.00&cu=INR")
         shot("4-pay")
+
+        // The message about the saved day covers the button for a few seconds.
+        rule.waitUntil("The message goes away", 15_000) {
+            rule.onAllNodesWithText("सेव हुआ", substring = true).fetchSemanticsNodes().isEmpty()
+        }
 
         // 6. Record that payment, then a devotee whose payment is still due
         tapScrolled("received")
