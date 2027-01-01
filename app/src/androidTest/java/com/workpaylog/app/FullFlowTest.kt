@@ -83,13 +83,15 @@ class FullFlowTest {
     private fun waitForQr(expected: String) {
         Espresso.closeSoftKeyboard()
         var last = "nothing"
-        rule.waitUntil("The QR code on screen reads $expected", 15_000) {
+        val end = System.currentTimeMillis() + 15_000
+        while (last != expected && System.currentTimeMillis() < end) {
             rule.onNodeWithTag("qr").performScrollTo()
             rule.waitForIdle()
             last = runCatching { scanQr() }.getOrElse { it.toString() }
             if (last != expected) Thread.sleep(300)
-            last == expected
         }
+        if (last != expected) shot("failed-qr")
+        assertEquals("The QR code on screen", expected, last)
     }
     private fun scanQr(): String {
         val screen = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot()
@@ -120,6 +122,7 @@ class FullFlowTest {
         rule.onNodeWithText("जगह चुनें / Choose location").performScrollTo().performClick()
         // The button's words differ between Android versions, and older ones ask nothing after it.
         val use = device.wait(Until.findObject(By.text(button("use this folder|select|allow access to .*"))), 20_000)
+        if (use == null) shot("failed-picker")
         assertNotNull("The folder picker has no select button", use)
         use.click()
         device.wait(Until.findObject(By.text(button("allow"))), 6_000)?.click()
@@ -131,7 +134,9 @@ class FullFlowTest {
         tapScrolled("log-full")
         waitForTag("edit-today")
         waitForNote(DEFAULT_FOLDER, "| Full day | 8h | ₹1,500 | ₹1,500 |")
-        val shown = context.getSystemService(NotificationManager::class.java).activeNotifications.single().notification
+        val manager = context.getSystemService(NotificationManager::class.java)
+        rule.waitUntil("A confirmation is shown", 10_000) { manager.activeNotifications.isNotEmpty() }
+        val shown = manager.activeNotifications.single().notification
         assertTrue(shown.extras.getString("android.text")!!.contains("Note updated: Work & Payment Log"))
 
         // 4. Edit: overtime, own pay, note above the keyboard
