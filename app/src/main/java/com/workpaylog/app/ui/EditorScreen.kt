@@ -38,6 +38,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.onFocusChanged
@@ -134,7 +135,12 @@ private fun NoteInput(note: String, scroll: ScrollState, onChange: (String) -> U
     var focused by remember { mutableStateOf(false) }
     // This is the last field. The form can scroll further once the keyboard has taken its space,
     // so go to the new end then; otherwise the keyboard covers what is being typed.
-    LaunchedEffect(focused, scroll.maxValue) { if (focused) scroll.scrollTo(scroll.maxValue) }
+    // Each keyboard animation step restarts this, so it scrolls once, after the keyboard has settled.
+    LaunchedEffect(focused, scroll.maxValue) {
+        if (!focused) return@LaunchedEffect
+        repeat(15) { withFrameNanos {} }
+        scroll.animateScrollTo(scroll.maxValue)
+    }
     OutlinedTextField(
         value = note,
         onValueChange = onChange,

@@ -5,6 +5,7 @@ import android.app.NotificationManager
 import android.content.Context
 import android.os.Build
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
@@ -109,6 +110,10 @@ class FullFlowTest {
         rule.onNode(hasText("Payment for this day")).performTextReplacement("2000")
         rule.onNode(hasText("Note (optional)")).performTextInput("Release night")
         shot("5-editor")
+        rule.waitUntil("The note box is fully above the Save button while typing", 5_000) {
+            rule.onNode(hasText("Note (optional)")).getUnclippedBoundsInRoot().bottom <=
+                rule.onNodeWithText("Save 10h, ₹2,000").getUnclippedBoundsInRoot().top
+        }
         rule.onNodeWithText("Save 10h, ₹2,000").performClick()
         waitFor("Overtime logged")
         waitForNote(DEFAULT_FOLDER, "| Overtime | 10h | ₹2,000 | ₹2,000 | Release night |")
